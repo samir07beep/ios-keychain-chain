@@ -1,0 +1,8 @@
+1795881691458 [824ms]   success with 4 unit tries
+1795881691472 [843ms]   inside stage1_prim
+1795881691483 [855ms]   after setting up prims
+1795881691496 [866ms]   after gc disable
+1795881691509 [879ms]   v63: fn=0x10e3c1b60
+1795881691803 [3ms]     inside stage1_rce from worker
+1795881691816 [14ms]    attempt 1/6
+1795881691830 [27ms]    try aar/w

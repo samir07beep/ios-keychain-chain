@@ -2061,3 +2061,224 @@
 1795881413208 [847ms]   v62: iPhone12,3_5_22G90 slide=0x-207d000 hdr=false
 1795881413218 [855ms]   v62: iPhone12,8_22G90 slide=0x-207d000 hdr=false
 1795881413229 [865ms]   v62: iPhone13,1_22G90 slide=0x-207d000 hdr=false
+1795881639626 [3ms]     inside stage1_rce from worker
+1795881639636 [15ms]    attempt 1/6
+1795881639648 [25ms]    try aar/w
+1795881640710 [3ms]     inside stage1_rce from worker
+1795881640720 [14ms]    attempt 1/6
+1795881640732 [26ms]    try aar/w
+1795881640978 [272ms]   success with 12 unit tries
+1795881640991 [285ms]   inside stage1_prim
+1795881641002 [296ms]   after setting up prims
+1795881641013 [306ms]   after gc disable
+1795881641024 [317ms]   v63: fn=0x1103a1b60
+1795881660042 [3ms]     inside stage1_rce from worker
+1795881660053 [14ms]    attempt 1/6
+1795881660064 [25ms]    try aar/w
+1795881660261 [222ms]   success with 9 unit tries
+1795881660274 [235ms]   inside stage1_prim
+1795881660284 [245ms]   after setting up prims
+1795881660294 [255ms]   after gc disable
+1795881660302 [265ms]   v63: fn=0x114801b60
+1795881660614 [3ms]     inside stage1_rce from worker
+1795881660629 [17ms]    attempt 1/6
+1795881660644 [31ms]    try aar/w
+1795881660988 [378ms]   success with 18 unit tries
+1795881661000 [391ms]   inside stage1_prim
+1795881661010 [401ms]   after setting up prims
+1795881661020 [412ms]   after gc disable
+1795881661030 [421ms]   v63: fn=0x10d941b60
+1795881690634 [4ms]     inside stage1_rce from worker
+1795881690645 [17ms]    attempt 1/6
+1795881690657 [29ms]    try aar/w
+1795881691312 [684ms]   failed _make_rw ... retry
+1795881691324 [696ms]   attempt 1 failed
+1795881691335 [707ms]   attempt 2/6
+1795881691346 [718ms]   try aar/w
+1795881834083 [3ms]     inside stage1_rce from worker
+1795881834096 [14ms]    attempt 1/6
+1795881834107 [28ms]    try aar/w
+1795881834530 [4ms]     inside stage1_rce from worker
+1795881834549 [22ms]    attempt 1/6
+1795881834562 [39ms]    try aar/w
+1795881837305 [2ms]     inside stage1_rce from worker
+1795881837315 [13ms]    attempt 1/6
+1795881837326 [24ms]    try aar/w
+1795881837862 [560ms]   failed _make_rw ... retry
+1795881837874 [572ms]   attempt 1 failed
+1795881837885 [583ms]   attempt 2/6
+1795881837895 [594ms]   try aar/w
+1795881838008 [707ms]   success with 5 unit tries
+1795881838020 [719ms]   inside stage1_prim
+1795881838031 [729ms]   after setting up prims
+1795881838041 [740ms]   after gc disable
+1795881838051 [750ms]   v64: fn=0x10f961b60
+1795881838063 [762ms]   v64: fn+10 ERR
+1795881838073 [772ms]   v64: fn+18 ERR
+1795881838083 [782ms]   v64: fn+20 ERR
+1795881838111 [810ms]   v64: fallback base=0x198081000 id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795881838123 [822ms]   jsc_base now: 0x198081000
+1795881838133 [832ms]   ios_version: 18,6
+1795881838141 [842ms]   pthread_create_got: 0x199bed038
+1795881838202 [901ms]   jsc_ncmds=20
+1795881838212 [911ms]     lc[0] cmd=0x19 size=1112 nm=__TEXT
+1795881838223 [922ms]     lc[1] cmd=0x19 size=872 nm=__DATA_CONST
+1795881838234 [932ms]     lc[2] cmd=0x19 size=472 nm=__DATA
+1795881838244 [943ms]     lc[3] cmd=0x19 size=72 nm=__LINKEDIT
+1795881838253 [953ms]     lc[4] cmd=0xd size=96 nm=/System/Library/Framewor
+1795881838262 [961ms]     lc[5] cmd=0x80000033 size=16 nm=h^)|Pd
+1795881838272 [971ms]     lc[6] cmd=0x2 size=24 nm=`t
+1795881838282 [981ms]     lc[7] cmd=0xb size=80 nm=
+1795881838293 [991ms]     lc[8] cmd=0x1b size=24 nm=J;J6E
+1795881838303 [1001ms]    lc[9] cmd=0x32 size=32 nm=
+1795881838312 [1011ms]  jsc_off: 0xfaafcc
+1795881838329 [1028ms]  brute done hit=none
+1795881838340 [1037ms]  resolver failed, jsc=0x198081000
+1795881838350 [1048ms]  v62: keys=78 jsc=0x198081000
+1795881838361 [1058ms]  v62: iPhone11,2_4_6_22G86 slide=0x-207d000 hdr=false
+1795881838370 [1069ms]  v62: iPhone11,8_22G86 slide=0x-207d000 hdr=false
+1795881838380 [1079ms]  v62: iPhone12,1_22G86 slide=0x-207d000 hdr=false
+1795881838391 [1089ms]  v62: iPhone12,3_5_22G86 slide=0x-207d000 hdr=false
+1795881838399 [1099ms]  v62: iPhone12,8_22G86 slide=0x-207d000 hdr=false
+1795881838409 [1107ms]  v62: iPhone13,1_22G86 slide=0x-207d000 hdr=false
+1795881838419 [1117ms]  v62: iPhone13,2_3_22G86 slide=0x-207d000 hdr=false
+1795881838431 [1128ms]  v62: iPhone13,4_22G86 slide=0x-207d000 hdr=false
+1795881838442 [1139ms]  v62: iPhone14,2_22G86 slide=0x-207d000 hdr=false
+1795881838452 [1150ms]  v62: iPhone14,3_22G86 slide=0x-207d000 hdr=false
+1795881838463 [1160ms]  v62: iPhone14,4_22G86 slide=0x-207d000 hdr=false
+1795881838474 [1171ms]  v62: iPhone14,5_22G86 slide=0x-207d000 hdr=false
+1795881838484 [1182ms]  v62: iPhone14,6_22G86 slide=0x-207d000 hdr=false
+1795881838495 [1192ms]  v62: iPhone14,7_22G86 slide=0x-207d000 hdr=false
+1795881838505 [1203ms]  v62: iPhone14,8_22G86 slide=0x-207d000 hdr=false
+1795881838516 [1214ms]  v62: iPhone15,2_22G86 slide=0x-2081000 hdr=false
+1795881838527 [1225ms]  v62: iPhone15,3_22G86 slide=0x-2081000 hdr=false
+1795881838537 [1235ms]  v62: iPhone15,4_22G86 slide=0x-207d000 hdr=false
+1795881838551 [1249ms]  v62: iPhone15,5_22G86 slide=0x-207d000 hdr=false
+1795881838563 [1261ms]  v62: iPhone16,1_22G86 slide=0x-2081000 hdr=false
+1795881838576 [1272ms]  v62: iPhone16,2_22G86 slide=0x-2081000 hdr=false
+1795881838586 [1285ms]  v62: iPhone17,1_22G86 slide=0x-2081000 hdr=false
+1795881838597 [1295ms]  v62: iPhone17,2_22G86 slide=0x-2081000 hdr=false
+1795881838608 [1305ms]  v62: iPhone17,3_22G86 slide=0x-207d000 hdr=false
+1795881838619 [1317ms]  v62: iPhone17,4_22G86 slide=0x-207d000 hdr=false
+1795881838630 [1328ms]  v62: iPhone17,5_22G86 slide=0x-207d000 hdr=false
+1795881838644 [1341ms]  v62: iPhone11,2_4_6_22G90 slide=0x-207d000 hdr=false
+1795881838658 [1353ms]  v62: iPhone11,8_22G90 slide=0x-207d000 hdr=false
+1795881838669 [1367ms]  v62: iPhone12,1_22G90 slide=0x-207d000 hdr=false
+1795881838680 [1378ms]  v62: iPhone12,3_5_22G90 slide=0x-207d000 hdr=false
+1795881838691 [1389ms]  v62: iPhone12,8_22G90 slide=0x-207d000 hdr=false
+1795881838699 [1399ms]  v62: iPhone13,1_22G90 slide=0x-207d000 hdr=false
+1795881838710 [1408ms]  v62: iPhone13,2_3_22G90 slide=0x-207d000 hdr=false
+1795881838721 [1418ms]  v62: iPhone13,4_22G90 slide=0x-207d000 hdr=false
+1795881838731 [1429ms]  v62: iPhone14,2_22G90 slide=0x-207d000 hdr=false
+1795881838742 [1440ms]  v62: iPhone14,3_22G90 slide=0x-207d000 hdr=false
+1795881838753 [1450ms]  v62: iPhone14,4_22G90 slide=0x-207d000 hdr=false
+1795881838764 [1462ms]  v62: iPhone14,5_22G90 slide=0x-207d000 hdr=false
+1795881838774 [1473ms]  v62: iPhone14,6_22G90 slide=0x-207d000 hdr=false
+1795881838782 [1482ms]  v62: iPhone14,7_22G90 slide=0x-207d000 hdr=false
+1795881838792 [1491ms]  v62: iPhone14,8_22G90 slide=0x-207d000 hdr=false
+1795881838804 [1501ms]  v62: iPhone15,2_22G90 slide=0x-2081000 hdr=false
+1795881838815 [1513ms]  v62: iPhone15,3_22G90 slide=0x-2081000 hdr=false
+1795881838826 [1524ms]  v62: iPhone15,4_22G90 slide=0x-207d000 hdr=false
+1795881838837 [1535ms]  v62: iPhone15,5_22G90 slide=0x-207d000 hdr=false
+1795881838848 [1547ms]  v62: iPhone16,1_22G90 slide=0x-2081000 hdr=false
+1795881838859 [1557ms]  v62: iPhone16,2_22G90 slide=0x-2081000 hdr=false
+1795881838871 [1568ms]  v62: iPhone17,1_22G90 slide=0x-2081000 hdr=false
+1795881838881 [1579ms]  v62: iPhone17,2_22G90 slide=0x-2081000 hdr=false
+1795881838892 [1590ms]  v62: iPhone17,3_22G90 slide=0x-207d000 hdr=false
+1795881838903 [1601ms]  v62: iPhone17,4_22G90 slide=0x-207d000 hdr=false
+1795881838914 [1612ms]  v62: iPhone17,5_22G90 slide=0x-207d000 hdr=false
+1795881838925 [1623ms]  v62: iPhone11,2_4_6_22G100 slide=0x-207d000 hdr=false
+1795881838933 [1633ms]  v62: iPhone11,8_22G100 slide=0x-207d000 hdr=false
+1795881838944 [1642ms]  v62: iPhone12,1_22G100 slide=0x-207d000 hdr=false
+1795881838962 [1658ms]  v62: iPhone12,3_5_22G100 slide=0x-207d000 hdr=false
+1795881838972 [1670ms]  v62: iPhone12,8_22G100 slide=0x-207d000 hdr=false
+1795881838983 [1681ms]  v62: iPhone13,1_22G100 slide=0x-207d000 hdr=false
+1795881838992 [1692ms]  v62: iPhone13,2_3_22G100 slide=0x-207d000 hdr=false
+1795881838999 [1700ms]  v62: iPhone13,4_22G100 slide=0x-207d000 hdr=false
+1795881839010 [1710ms]  v62: iPhone14,2_22G100 slide=0x-207d000 hdr=false
+1795881839020 [1719ms]  v62: iPhone14,3_22G100 slide=0x-207d000 hdr=false
+1795881839031 [1729ms]  v62: iPhone14,4_22G100 slide=0x-207d000 hdr=false
+1795881839042 [1740ms]  v62: iPhone14,5_22G100 slide=0x-207d000 hdr=false
+1795881839053 [1751ms]  v62: iPhone14,6_22G100 slide=0x-207d000 hdr=false
+1795881839065 [1763ms]  v62: iPhone14,7_22G100 slide=0x-207d000 hdr=false
+1795881839076 [1774ms]  v62: iPhone14,8_22G100 slide=0x-207d000 hdr=false
+1795881839086 [1785ms]  v62: iPhone15,2_22G100 slide=0x-2081000 hdr=false
+1795881839097 [1795ms]  v62: iPhone15,3_22G100 slide=0x-2081000 hdr=false
+1795881839109 [1806ms]  v62: iPhone15,4_22G100 slide=0x-207d000 hdr=false
+1795881839119 [1817ms]  v62: iPhone15,5_22G100 slide=0x-207d000 hdr=false
+1795881839129 [1828ms]  v62: iPhone16,1_22G100 slide=0x-2081000 hdr=false
+1795881839139 [1837ms]  v62: iPhone16,2_22G100 slide=0x-2081000 hdr=false
+1795881839149 [1848ms]  v62: iPhone17,1_22G100 slide=0x-2081000 hdr=false
+1795881839197 [1896ms]  v62: no device passed
+1795881839206 [1905ms]  pc[0] reading 0x78a94657f6
+1795881839216 [1915ms]  pc[0]: 0x78a94657f6 (page scan below)
+1795881839227 [1925ms]  ptrfix: low=0xa94657f6 off=0x6988 hi0=0x1 cands=0x2,0x1,0x3,0x19
+1795881839768 [3ms]     inside stage1_rce from worker
+1795881839779 [14ms]    attempt 1/6
+1795881839791 [26ms]    try aar/w
+1795881839984 [219ms]   success with 8 unit tries
+1795881839997 [233ms]   inside stage1_prim
+1795881840007 [243ms]   after setting up prims
+1795881840018 [253ms]   after gc disable
+1795881840028 [264ms]   v64: fn=0x10e921b60
+1795881840040 [276ms]   v64: fn+10 ERR
+1795881840051 [287ms]   v64: fn+18 ERR
+1795881840059 [297ms]   v64: fn+20 ERR
+1795881840071 [308ms]   v64: fallback base=0x198081000 id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795881840082 [317ms]   jsc_base now: 0x198081000
+1795881840091 [328ms]   ios_version: 18,6
+1795881840101 [337ms]   pthread_create_got: 0x199bed038
+1795881840111 [347ms]   pthread_create: 0x78a94657f6
+1795881840121 [357ms]   pthread_create_offset: 0x6988
+1795881840131 [367ms]   pc: 0x78a94657f6 got: 0x199bed038
+1795881840141 [377ms]   pc_raw: 0xa9455ff8a94657f6
+1795881840152 [388ms]   got_m8: 0xa9474ff4a9487bfd got_p8: 0x910243ffa94467fa
+1795881840160 [398ms]   jsc_ncmds=20
+1795881840171 [406ms]     lc[0] cmd=0x19 size=1112 nm=__TEXT
+1795881840180 [416ms]     lc[1] cmd=0x19 size=872 nm=__DATA_CONST
+1795881840191 [426ms]     lc[2] cmd=0x19 size=472 nm=__DATA
+1795881840201 [436ms]     lc[3] cmd=0x19 size=72 nm=__LINKEDIT
+1795881840211 [447ms]     lc[4] cmd=0xd size=96 nm=/System/Library/Framewor
+1795881840222 [457ms]     lc[5] cmd=0x80000033 size=16 nm=h^)|Pd
+1795881840232 [468ms]     lc[6] cmd=0x2 size=24 nm=`t
+1795881840242 [478ms]     lc[7] cmd=0xb size=80 nm=
+1795881840253 [489ms]     lc[8] cmd=0x1b size=24 nm=J;J6E
+1795881840264 [499ms]     lc[9] cmd=0x32 size=32 nm=
+1795881840273 [509ms]   jsc_off: 0xfaafcc
+1795881840286 [521ms]   brute done hit=none
+1795881840296 [531ms]   resolver failed, jsc=0x198081000
+1795881840306 [541ms]   v62: keys=78 jsc=0x198081000
+1795881840315 [552ms]   v62: iPhone11,2_4_6_22G86 slide=0x-207d000 hdr=false
+1795881840327 [560ms]   v62: iPhone11,8_22G86 slide=0x-207d000 hdr=false
+1795881840340 [574ms]   v62: iPhone12,1_22G86 slide=0x-207d000 hdr=false
+1795881840350 [585ms]   v62: iPhone12,3_5_22G86 slide=0x-207d000 hdr=false
+1795881840363 [597ms]   v62: iPhone12,8_22G86 slide=0x-207d000 hdr=false
+1795881840373 [608ms]   v62: iPhone13,1_22G86 slide=0x-207d000 hdr=false
+1795881840384 [619ms]   v62: iPhone13,2_3_22G86 slide=0x-207d000 hdr=false
+1795881840396 [630ms]   v62: iPhone13,4_22G86 slide=0x-207d000 hdr=false
+1795881840407 [641ms]   v62: iPhone14,2_22G86 slide=0x-207d000 hdr=false
+1795881840418 [652ms]   v62: iPhone14,3_22G86 slide=0x-207d000 hdr=false
+1795881840429 [663ms]   v62: iPhone14,4_22G86 slide=0x-207d000 hdr=false
+1795881840440 [674ms]   v62: iPhone14,5_22G86 slide=0x-207d000 hdr=false
+1795881840448 [685ms]   v62: iPhone14,6_22G86 slide=0x-207d000 hdr=false
+1795881840459 [693ms]   v62: iPhone14,7_22G86 slide=0x-207d000 hdr=false
+1795881840470 [705ms]   v62: iPhone14,8_22G86 slide=0x-207d000 hdr=false
+1795881840481 [715ms]   v62: iPhone15,2_22G86 slide=0x-2081000 hdr=false
+1795881840492 [726ms]   v62: iPhone15,3_22G86 slide=0x-2081000 hdr=false
+1795881840503 [737ms]   v62: iPhone15,4_22G86 slide=0x-207d000 hdr=false
+1795881840514 [749ms]   v62: iPhone15,5_22G86 slide=0x-207d000 hdr=false
+1795881840526 [760ms]   v62: iPhone16,1_22G86 slide=0x-2081000 hdr=false
+1795881840537 [771ms]   v62: iPhone16,2_22G86 slide=0x-2081000 hdr=false
+1795881840548 [783ms]   v62: iPhone17,1_22G86 slide=0x-2081000 hdr=false
+1795881840559 [794ms]   v62: iPhone17,2_22G86 slide=0x-2081000 hdr=false
+1795881840571 [805ms]   v62: iPhone17,3_22G86 slide=0x-207d000 hdr=false
+1795881840582 [817ms]   v62: iPhone17,4_22G86 slide=0x-207d000 hdr=false
+1795881840595 [828ms]   v62: iPhone17,5_22G86 slide=0x-207d000 hdr=false
+1795881840606 [840ms]   v62: iPhone11,2_4_6_22G90 slide=0x-207d000 hdr=false
+1795881840617 [851ms]   v62: iPhone11,8_22G90 slide=0x-207d000 hdr=false
+1795881840627 [862ms]   v62: iPhone12,1_22G90 slide=0x-207d000 hdr=false
+1795881840637 [872ms]   v62: iPhone12,3_5_22G90 slide=0x-207d000 hdr=false
+1795881840648 [883ms]   v62: iPhone12,8_22G90 slide=0x-207d000 hdr=false
+1795881840659 [894ms]   v62: iPhone13,1_22G90 slide=0x-207d000 hdr=false
+1795881841208 [1442ms]  pc[0]: 0x78a94657f6 (page scan below)
+1795881841219 [1454ms]  ptrfix: low=0xa94657f6 off=0x6988 hi0=0x1 cands=0x2,0x1,0x3,0x19
