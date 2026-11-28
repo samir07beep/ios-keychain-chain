@@ -2427,3 +2427,359 @@
 1795882307210 [397ms]   v67: sect 0x1e88bc8b0 n=803 ind=6
 1795882307223 [411ms]   v67: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
 1795882307235 [423ms]   v67: cands=220 named=1802b7dd4
+1795882397090 [2ms]     inside stage1_rce from worker
+1795882397102 [14ms]    attempt 1/6
+1795882397117 [25ms]    try aar/w
+1795882397605 [518ms]   success with 28 unit tries
+1795882397618 [531ms]   inside stage1_prim
+1795882397629 [541ms]   after setting up prims
+1795882397640 [552ms]   after gc disable
+1795882397650 [563ms]   v64: fn=0x10c901b60
+1795882397662 [575ms]   v64: fn+10 ERR
+1795882397676 [585ms]   v64: fn+18 ERR
+1795882397687 [600ms]   v64: fn+20 ERR
+1795882397700 [613ms]   v64: fallback base=0x198081000 id=
+1795882397709 [623ms]   jsc_base now: 0x198081000
+1795882397721 [633ms]   ios_version: 18,6
+1795882397732 [645ms]   v68: sect 0x1e88bc8b0 n=803
+1795882397745 [658ms]   v68: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882397756 [669ms]   v68: cands=96 named=1802b7dd4
+1795882406340 [3ms]     inside stage1_rce from worker
+1795882406351 [14ms]    attempt 1/6
+1795882406361 [25ms]    try aar/w
+1795882406716 [3ms]     inside stage1_rce from worker
+1795882406727 [13ms]    attempt 1/6
+1795882406737 [25ms]    try aar/w
+1795882415678 [2ms]     inside stage1_rce from worker
+1795882415690 [14ms]    attempt 1/6
+1795882415702 [26ms]    try aar/w
+1795882415941 [265ms]   success with 10 unit tries
+1795882415953 [278ms]   inside stage1_prim
+1795882415964 [289ms]   after setting up prims
+1795882415974 [300ms]   after gc disable
+1795882415984 [309ms]   v64: fn=0x10e941b60
+1795882415996 [321ms]   v64: fn+10 ERR
+1795882416007 [332ms]   v64: fn+18 ERR
+1795882416018 [342ms]   v64: fn+20 ERR
+1795882416032 [357ms]   v64: fallback base=0x198081000 id=
+1795882416044 [368ms]   jsc_base now: 0x198081000
+1795882416057 [380ms]   ios_version: 18,6
+1795882416066 [392ms]   v68: sect 0x1e88bc8b0 n=803
+1795882416079 [405ms]   v68: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882416090 [416ms]   v68: cands=96 named=1802b7dd4
+1795882416108 [432ms]   v68: walk 4095 0x194080000
+1795882416124 [450ms]   v68: walk 8191 0x190080000
+1795882416139 [465ms]   v68: walk 12287 0x18c080000
+1795882416156 [481ms]   v68: walk 16383 0x188080000
+1795882416173 [498ms]   v68: walk 20479 0x184080000
+1795882416189 [515ms]   v68: walk 24575 0x180080000
+1795882416730 [3ms]     inside stage1_rce from worker
+1795882416741 [14ms]    attempt 1/6
+1795882416753 [25ms]    try aar/w
+1795882416884 [157ms]   success with 3 unit tries
+1795882416897 [169ms]   inside stage1_prim
+1795882416908 [181ms]   after setting up prims
+1795882416919 [192ms]   after gc disable
+1795882416930 [203ms]   v64: fn=0x112381b60
+1795882416943 [216ms]   v64: fn+10 ERR
+1795882416954 [226ms]   v64: fn+18 ERR
+1795882416965 [237ms]   v64: fn+20 ERR
+1795882416978 [251ms]   v64: fallback base=0x198081000 id=
+1795882416989 [262ms]   jsc_base now: 0x198081000
+1795882417000 [273ms]   ios_version: 18,6
+1795882417011 [284ms]   v68: sect 0x1e88bc8b0 n=803
+1795882417024 [297ms]   v68: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882417035 [308ms]   v68: cands=96 named=1802b7dd4
+1795882417052 [326ms]   v68: walk 4095 0x194080000
+1795882417068 [342ms]   v68: walk 8191 0x190080000
+1795882417083 [357ms]   v68: walk 12287 0x18c080000
+1795882417100 [373ms]   v68: walk 16383 0x188080000
+1795882417117 [390ms]   v68: walk 20479 0x184080000
+1795882417134 [407ms]   v68: walk 24575 0x180080000
+1795882427431 [3ms]     inside stage1_rce from worker
+1795882427442 [13ms]    attempt 1/6
+1795882427452 [24ms]    try aar/w
+1795882427833 [2ms]     inside stage1_rce from worker
+1795882427842 [13ms]    attempt 1/6
+1795882427853 [23ms]    try aar/w
+1795882427949 [120ms]   success with 3 unit tries
+1795882427962 [132ms]   inside stage1_prim
+1795882427973 [143ms]   after setting up prims
+1795882427985 [154ms]   after gc disable
+1795882427995 [165ms]   v64: fn=0x10f901b60
+1795882428007 [178ms]   v64: fn+10 ERR
+1795882428022 [189ms]   v64: fn+18 ERR
+1795882428033 [202ms]   v64: fn+20 ERR
+1795882428045 [216ms]   v64: fallback base=0x198081000 id=
+1795882428056 [226ms]   jsc_base now: 0x198081000
+1795882428066 [238ms]   ios_version: 18,6
+1795882428077 [246ms]   v68: sect 0x1e88bc8b0 n=803
+1795882428090 [259ms]   v68: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882428101 [272ms]   v68: cands=96 named=1802b7dd4
+1795882428119 [289ms]   v68: walk 4095 0x194080000
+1795882428136 [306ms]   v68: walk 8191 0x190080000
+1795882428150 [321ms]   v68: walk 12287 0x18c080000
+1795882428167 [337ms]   v68: walk 16383 0x188080000
+1795882428186 [355ms]   v68: walk 20479 0x184080000
+1795882428201 [372ms]   v68: walk 24575 0x180080000
+1795882431448 [3ms]     inside stage1_rce from worker
+1795882431459 [16ms]    attempt 1/6
+1795882431472 [29ms]    try aar/w
+1795882431814 [369ms]   success with 16 unit tries
+1795882431827 [385ms]   inside stage1_prim
+1795882431838 [395ms]   after setting up prims
+1795882431848 [406ms]   after gc disable
+1795882431860 [417ms]   v64: fn=0x10e981b60
+1795882431873 [430ms]   v64: fn+10 ERR
+1795882431885 [441ms]   v64: fn+18 ERR
+1795882431895 [452ms]   v64: fn+20 ERR
+1795882431909 [466ms]   v64: fallback base=0x198081000 id=
+1795882431919 [476ms]   jsc_base now: 0x198081000
+1795882431932 [488ms]   ios_version: 18,6
+1795882431943 [499ms]   v68: sect 0x1e88bc8b0 n=803
+1795882431956 [513ms]   v68: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882431967 [525ms]   v68: cands=96 named=1802b7dd4
+1795882431984 [542ms]   v68: walk 4095 0x194080000
+1795882432002 [558ms]   v68: walk 8191 0x190080000
+1795882432016 [573ms]   v68: walk 12287 0x18c080000
+1795882432034 [591ms]   v68: walk 16383 0x188080000
+1795882432053 [610ms]   v68: walk 20479 0x184080000
+1795882432069 [626ms]   v68: walk 24575 0x180080000
+1795882432348 [3ms]     inside stage1_rce from worker
+1795882432359 [13ms]    attempt 1/6
+1795882432371 [25ms]    try aar/w
+1795882432672 [326ms]   success with 15 unit tries
+1795882432687 [342ms]   inside stage1_prim
+1795882432699 [355ms]   after setting up prims
+1795882432713 [368ms]   after gc disable
+1795882432723 [377ms]   v64: fn=0x110901b60
+1795882432736 [390ms]   v64: fn+10 ERR
+1795882432746 [401ms]   v64: fn+18 ERR
+1795882432756 [411ms]   v64: fn+20 ERR
+1795882432770 [425ms]   v64: fallback base=0x198081000 id=
+1795882432781 [436ms]   jsc_base now: 0x198081000
+1795882432790 [448ms]   ios_version: 18,6
+1795882432801 [456ms]   v68: sect 0x1e88bc8b0 n=803
+1795882432815 [470ms]   v68: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882432826 [482ms]   v68: cands=96 named=1802b7dd4
+1795882432842 [498ms]   v68: walk 4095 0x194080000
+1795882432859 [514ms]   v68: walk 8191 0x190080000
+1795882432874 [529ms]   v68: walk 12287 0x18c080000
+1795882432892 [546ms]   v68: walk 16383 0x188080000
+1795882432910 [565ms]   v68: walk 20479 0x184080000
+1795882432928 [582ms]   v68: walk 24575 0x180080000
+1795882535780 [3ms]     inside stage1_rce from worker
+1795882535793 [16ms]    attempt 1/6
+1795882535805 [29ms]    try aar/w
+1795882536030 [254ms]   success with 9 unit tries
+1795882536043 [267ms]   inside stage1_prim
+1795882536054 [278ms]   after setting up prims
+1795882536065 [290ms]   after gc disable
+1795882536075 [300ms]   v64: fn=0x110921b60
+1795882536087 [312ms]   v64: fn+10 ERR
+1795882536097 [322ms]   v64: fn+18 ERR
+1795882536107 [332ms]   v64: fn+20 ERR
+1795882536121 [345ms]   v64: fallback base=0x198081000 id=
+1795882536128 [355ms]   jsc_base now: 0x198081000
+1795882536136 [363ms]   ios_version: 18,6
+1795882536147 [371ms]   v69: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795882536158 [383ms]   v69: sect 0x1e88bc8b0 n=803
+1795882536172 [397ms]   v69: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882536183 [408ms]   v69: cands=96 named=1802b7dd4
+1795882536195 [420ms]   v69: predicted 0x20afc3000 magic=0x1907e42b
+1795882536233 [458ms]   v69: magic 0x197798000 id=/System/Library/PrivateFrameworks/Pegasus.framework/Pegasus
+1795882536245 [470ms]   v69: magic 0x19610c000 id=/System/Library/Frameworks/CallKit.framework/CallKit
+1795882536256 [481ms]   v69: magic 0x195644000 id=/System/Library/PrivateFrameworks/PlugInKit.framework/PlugInKit
+1795882536267 [491ms]   v69: magic 0x195478000 id=/System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities
+1795882536277 [502ms]   v69: magic 0x195048000 id=/System/Library/Frameworks/CoreVideo.framework/CoreVideo
+1795882536288 [513ms]   v69: magic 0x194504000 id=/System/Library/PrivateFrameworks/AppleMediaServices.framework/AppleMediaServices
+1795882536298 [523ms]   v69: magic 0x194118000 id=/System/Library/PrivateFrameworks/XCTTargetBootstrap.framework/XCTTargetBootstrap
+1795882536309 [533ms]   v69: magic 0x19402c000 id=/System/Library/PrivateFrameworks/AXMediaUtilities.framework/AXMediaUtilities
+1795882536321 [544ms]   v69: magic 0x193f64000 id=/System/Library/PrivateFrameworks/TextInput.framework/TextInput
+1795882536331 [556ms]   v69: magic 0x1937fc000 id=/System/Library/Frameworks/Intents.framework/Intents
+1795882536342 [566ms]   v69: magic 0x1936e4000 id=/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit
+1795882536350 [576ms]   v69: magic 0x19343c000 id=/usr/lib/libmecabra.dylib
+1795882536365 [589ms]   v69: sweep 8191 0x190080000 magics=15
+1795882536388 [612ms]   v69: sweep 16383 0x188080000 magics=20
+1795882536417 [641ms]   v69: sweep 24575 0x180080000 magics=35
+1795882536991 [3ms]     inside stage1_rce from worker
+1795882537002 [15ms]    attempt 1/6
+1795882537017 [29ms]    try aar/w
+1795882537551 [564ms]   failed _make_rw ... retry
+1795882537562 [575ms]   attempt 1 failed
+1795882537572 [585ms]   attempt 2/6
+1795882537583 [596ms]   try aar/w
+1795882537667 [680ms]   success with 3 unit tries
+1795882537681 [694ms]   inside stage1_prim
+1795882537692 [705ms]   after setting up prims
+1795882537704 [717ms]   after gc disable
+1795882537715 [728ms]   v64: fn=0x1108a1b60
+1795882537728 [741ms]   v64: fn+10 ERR
+1795882537739 [752ms]   v64: fn+18 ERR
+1795882537750 [763ms]   v64: fn+20 ERR
+1795882537764 [777ms]   v64: fallback base=0x198081000 id=
+1795882537775 [787ms]   jsc_base now: 0x198081000
+1795882537786 [800ms]   ios_version: 18,6
+1795882537796 [810ms]   v69: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795882537806 [820ms]   v69: sect 0x1e88bc8b0 n=803
+1795882537819 [832ms]   v69: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882537954 [969ms]   v69: magic 0x1937fc000 id=/System/Library/Frameworks/Intents.framework/Intents
+1795882537965 [978ms]   v69: magic 0x1936e4000 id=/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit
+1795882537976 [989ms]   v69: magic 0x19343c000 id=/usr/lib/libmecabra.dylib
+1795882537992 [1005ms]  v69: sweep 8191 0x190080000 magics=15
+1795882538019 [1032ms]  v69: sweep 16383 0x188080000 magics=20
+1795882538044 [1058ms]  v69: sweep 24575 0x180080000 magics=35
+1795882550105 [3ms]     inside stage1_rce from worker
+1795882550116 [13ms]    attempt 1/6
+1795882550126 [24ms]    try aar/w
+1795882550221 [116ms]   success with 3 unit tries
+1795882550245 [143ms]   inside stage1_prim
+1795882550258 [153ms]   after setting up prims
+1795882550266 [166ms]   after gc disable
+1795882550276 [174ms]   v64: fn=0x110941b60
+1795882550288 [186ms]   v64: fn+10 ERR
+1795882550299 [196ms]   v64: fn+18 ERR
+1795882550309 [207ms]   v64: fn+20 ERR
+1795882550322 [220ms]   v64: fallback base=0x198081000 id=
+1795882550332 [230ms]   jsc_base now: 0x198081000
+1795882550343 [241ms]   ios_version: 18,6
+1795882550353 [251ms]   v69: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795882550363 [261ms]   v69: sect 0x1e88bc8b0 n=803
+1795882550376 [274ms]   v69: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882550387 [285ms]   v69: cands=96 named=1802b7dd4
+1795882550397 [295ms]   v69: predicted 0x20afc3000 magic=0x1907e42b
+1795882550408 [307ms]   v69: magic 0x197798000 id=/System/Library/PrivateFrameworks/Pegasus.framework/Pegasus
+1795882550421 [319ms]   v69: magic 0x19610c000 id=/System/Library/Frameworks/CallKit.framework/CallKit
+1795882550432 [331ms]   v69: magic 0x195644000 id=/System/Library/PrivateFrameworks/PlugInKit.framework/PlugInKit
+1795882550443 [341ms]   v69: magic 0x195478000 id=/System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities
+1795882550453 [352ms]   v69: magic 0x195048000 id=/System/Library/Frameworks/CoreVideo.framework/CoreVideo
+1795882550466 [363ms]   v69: magic 0x194504000 id=/System/Library/PrivateFrameworks/AppleMediaServices.framework/AppleMediaServices
+1795882550475 [374ms]   v69: magic 0x194118000 id=/System/Library/PrivateFrameworks/XCTTargetBootstrap.framework/XCTTargetBootstrap
+1795882550485 [384ms]   v69: magic 0x19402c000 id=/System/Library/PrivateFrameworks/AXMediaUtilities.framework/AXMediaUtilities
+1795882550496 [394ms]   v69: magic 0x193f64000 id=/System/Library/PrivateFrameworks/TextInput.framework/TextInput
+1795882550508 [406ms]   v69: magic 0x1937fc000 id=/System/Library/Frameworks/Intents.framework/Intents
+1795882550519 [417ms]   v69: magic 0x1936e4000 id=/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit
+1795882550530 [428ms]   v69: magic 0x19343c000 id=/usr/lib/libmecabra.dylib
+1795882550547 [444ms]   v69: sweep 8191 0x190080000 magics=15
+1795882550573 [470ms]   v69: sweep 16383 0x188080000 magics=20
+1795882550600 [497ms]   v69: sweep 24575 0x180080000 magics=35
+1795882551187 [3ms]     inside stage1_rce from worker
+1795882551199 [15ms]    attempt 1/6
+1795882551219 [35ms]    try aar/w
+1795882551740 [556ms]   failed _make_rw ... retry
+1795882551749 [568ms]   attempt 1 failed
+1795882551759 [576ms]   attempt 2/6
+1795882551769 [586ms]   try aar/w
+1795882551944 [760ms]   success with 7 unit tries
+1795882551957 [773ms]   inside stage1_prim
+1795882551967 [783ms]   after setting up prims
+1795882551979 [794ms]   after gc disable
+1795882551990 [805ms]   v64: fn=0x10e941b60
+1795882552002 [818ms]   v64: fn+10 ERR
+1795882552013 [828ms]   v64: fn+18 ERR
+1795882552025 [840ms]   v64: fn+20 ERR
+1795882558057 [3ms]     inside stage1_rce from worker
+1795882558073 [17ms]    attempt 1/6
+1795882558084 [30ms]    try aar/w
+1795882558455 [2ms]     inside stage1_rce from worker
+1795882558467 [13ms]    attempt 1/6
+1795882558479 [25ms]    try aar/w
+1795882558751 [297ms]   success with 14 unit tries
+1795882558765 [312ms]   inside stage1_prim
+1795882558776 [322ms]   after setting up prims
+1795882558788 [334ms]   after gc disable
+1795882558800 [346ms]   v64: fn=0x10c941b60
+1795882558812 [359ms]   v64: fn+10 ERR
+1795882558824 [369ms]   v64: fn+18 ERR
+1795882558834 [381ms]   v64: fn+20 ERR
+1795882558848 [394ms]   v64: fallback base=0x198081000 id=
+1795882558859 [405ms]   jsc_base now: 0x198081000
+1795882558870 [417ms]   ios_version: 18,6
+1795882558881 [427ms]   v69: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795882558891 [438ms]   v69: sect 0x1e88bc8b0 n=803
+1795882558905 [452ms]   v69: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882558917 [464ms]   v69: cands=96 named=1802b7dd4
+1795882558929 [475ms]   v69: predicted 0x20afc3000 magic=0x1907e42b
+1795882558940 [488ms]   v69: magic 0x197798000 id=/System/Library/PrivateFrameworks/Pegasus.framework/Pegasus
+1795882558952 [500ms]   v69: magic 0x19610c000 id=/System/Library/Frameworks/CallKit.framework/CallKit
+1795882558962 [510ms]   v69: magic 0x195644000 id=/System/Library/PrivateFrameworks/PlugInKit.framework/PlugInKit
+1795882558971 [520ms]   v69: magic 0x195478000 id=/System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities
+1795882558981 [528ms]   v69: magic 0x195048000 id=/System/Library/Frameworks/CoreVideo.framework/CoreVideo
+1795882558993 [540ms]   v69: magic 0x194504000 id=/System/Library/PrivateFrameworks/AppleMediaServices.framework/AppleMediaServices
+1795882559003 [550ms]   v69: magic 0x194118000 id=/System/Library/PrivateFrameworks/XCTTargetBootstrap.framework/XCTTargetBootstrap
+1795882559013 [560ms]   v69: magic 0x19402c000 id=/System/Library/PrivateFrameworks/AXMediaUtilities.framework/AXMediaUtilities
+1795882559023 [570ms]   v69: magic 0x193f64000 id=/System/Library/PrivateFrameworks/TextInput.framework/TextInput
+1795882559034 [581ms]   v69: magic 0x1937fc000 id=/System/Library/Frameworks/Intents.framework/Intents
+1795882559044 [591ms]   v69: magic 0x1936e4000 id=/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit
+1795882559053 [601ms]   v69: magic 0x19343c000 id=/usr/lib/libmecabra.dylib
+1795882559068 [616ms]   v69: sweep 8191 0x190080000 magics=15
+1795882559091 [639ms]   v69: sweep 16383 0x188080000 magics=20
+1795882559117 [664ms]   v69: sweep 24575 0x180080000 magics=35
+1795882564330 [3ms]     inside stage1_rce from worker
+1795882564342 [13ms]    attempt 1/6
+1795882564361 [28ms]    try aar/w
+1795882564492 [162ms]   success with 5 unit tries
+1795882564510 [181ms]   inside stage1_prim
+1795882564523 [193ms]   after setting up prims
+1795882564535 [206ms]   after gc disable
+1795882564547 [219ms]   v64: fn=0x110961b60
+1795882564562 [233ms]   v64: fn+10 ERR
+1795882564574 [245ms]   v64: fn+18 ERR
+1795882564583 [257ms]   v64: fn+20 ERR
+1795882564601 [273ms]   v64: fallback base=0x198081000 id=
+1795882564611 [284ms]   jsc_base now: 0x198081000
+1795882564620 [295ms]   ios_version: 18,6
+1795882564631 [303ms]   v69: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795882564642 [314ms]   v69: sect 0x1e88bc8b0 n=803
+1795882564655 [328ms]   v69: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882564666 [339ms]   v69: cands=96 named=1802b7dd4
+1795882564675 [350ms]   v69: predicted 0x20afc3000 magic=0x1907e42b
+1795882564686 [359ms]   v69: magic 0x197798000 id=/System/Library/PrivateFrameworks/Pegasus.framework/Pegasus
+1795882564699 [372ms]   v69: magic 0x19610c000 id=/System/Library/Frameworks/CallKit.framework/CallKit
+1795882564710 [383ms]   v69: magic 0x195644000 id=/System/Library/PrivateFrameworks/PlugInKit.framework/PlugInKit
+1795882564720 [394ms]   v69: magic 0x195478000 id=/System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities
+1795882564731 [404ms]   v69: magic 0x195048000 id=/System/Library/Frameworks/CoreVideo.framework/CoreVideo
+1795882564743 [416ms]   v69: magic 0x194504000 id=/System/Library/PrivateFrameworks/AppleMediaServices.framework/AppleMediaServices
+1795882564769 [442ms]   v69: magic 0x194118000 id=/System/Library/PrivateFrameworks/XCTTargetBootstrap.framework/XCTTargetBootstrap
+1795882564780 [452ms]   v69: magic 0x19402c000 id=/System/Library/PrivateFrameworks/AXMediaUtilities.framework/AXMediaUtilities
+1795882564790 [463ms]   v69: magic 0x193f64000 id=/System/Library/PrivateFrameworks/TextInput.framework/TextInput
+1795882564801 [474ms]   v69: magic 0x1937fc000 id=/System/Library/Frameworks/Intents.framework/Intents
+1795882564809 [484ms]   v69: magic 0x1936e4000 id=/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit
+1795882564818 [492ms]   v69: magic 0x19343c000 id=/usr/lib/libmecabra.dylib
+1795882564836 [508ms]   v69: sweep 8191 0x190080000 magics=15
+1795882564862 [535ms]   v69: sweep 16383 0x188080000 magics=20
+1795882564889 [562ms]   v69: sweep 24575 0x180080000 magics=35
+1795882565442 [2ms]     inside stage1_rce from worker
+1795882565453 [13ms]    attempt 1/6
+1795882565464 [24ms]    try aar/w
+1795882565677 [237ms]   success with 7 unit tries
+1795882565696 [253ms]   inside stage1_prim
+1795882565707 [267ms]   after setting up prims
+1795882565718 [278ms]   after gc disable
+1795882565729 [289ms]   v64: fn=0x110921b60
+1795882565741 [302ms]   v64: fn+10 ERR
+1795882565752 [312ms]   v64: fn+18 ERR
+1795882565763 [323ms]   v64: fn+20 ERR
+1795882565777 [337ms]   v64: fallback base=0x198081000 id=
+1795882565790 [350ms]   jsc_base now: 0x198081000
+1795882565801 [361ms]   ios_version: 18,6
+1795882565812 [372ms]   v69: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795882565824 [383ms]   v69: sect 0x1e88bc8b0 n=803
+1795882565837 [398ms]   v69: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882565849 [410ms]   v69: cands=96 named=1802b7dd4
+1795882565860 [420ms]   v69: predicted 0x20afc3000 magic=0x1907e42b
+1795882565872 [433ms]   v69: magic 0x197798000 id=/System/Library/PrivateFrameworks/Pegasus.framework/Pegasus
+1795882565885 [446ms]   v69: magic 0x19610c000 id=/System/Library/Frameworks/CallKit.framework/CallKit
+1795882565897 [458ms]   v69: magic 0x195644000 id=/System/Library/PrivateFrameworks/PlugInKit.framework/PlugInKit
+1795882565908 [468ms]   v69: magic 0x195478000 id=/System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities
+1795882565918 [479ms]   v69: magic 0x195048000 id=/System/Library/Frameworks/CoreVideo.framework/CoreVideo
+1795882565929 [490ms]   v69: magic 0x194504000 id=/System/Library/PrivateFrameworks/AppleMediaServices.framework/AppleMediaServices
+1795882565939 [500ms]   v69: magic 0x194118000 id=/System/Library/PrivateFrameworks/XCTTargetBootstrap.framework/XCTTargetBootstrap
+1795882565949 [510ms]   v69: magic 0x19402c000 id=/System/Library/PrivateFrameworks/AXMediaUtilities.framework/AXMediaUtilities
+1795882565959 [520ms]   v69: magic 0x193f64000 id=/System/Library/PrivateFrameworks/TextInput.framework/TextInput
+1795882565971 [532ms]   v69: magic 0x1937fc000 id=/System/Library/Frameworks/Intents.framework/Intents
+1795882565981 [542ms]   v69: magic 0x1936e4000 id=/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit
+1795882565991 [552ms]   v69: magic 0x19343c000 id=/usr/lib/libmecabra.dylib
+1795882566008 [569ms]   v69: sweep 8191 0x190080000 magics=15
+1795882566031 [592ms]   v69: sweep 16383 0x188080000 magics=20
+1795882566055 [616ms]   v69: sweep 24575 0x180080000 magics=35

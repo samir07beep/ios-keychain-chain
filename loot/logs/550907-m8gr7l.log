@@ -1,0 +1,23 @@
+1795882552039 [854ms]   v64: fallback base=0x198081000 id=
+1795882552051 [866ms]   jsc_base now: 0x198081000
+1795882552063 [879ms]   ios_version: 18,6
+1795882552074 [889ms]   v69: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795882552084 [900ms]   v69: sect 0x1e88bc8b0 n=803
+1795882552098 [914ms]   v69: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882552109 [925ms]   v69: cands=96 named=1802b7dd4
+1795882552120 [935ms]   v69: predicted 0x20afc3000 magic=0x1907e42b
+1795882552132 [948ms]   v69: magic 0x197798000 id=/System/Library/PrivateFrameworks/Pegasus.framework/Pegasus
+1795882552145 [961ms]   v69: magic 0x19610c000 id=/System/Library/Frameworks/CallKit.framework/CallKit
+1795882552156 [972ms]   v69: magic 0x195644000 id=/System/Library/PrivateFrameworks/PlugInKit.framework/PlugInKit
+1795882552167 [983ms]   v69: magic 0x195478000 id=/System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities
+1795882552177 [993ms]   v69: magic 0x195048000 id=/System/Library/Frameworks/CoreVideo.framework/CoreVideo
+1795882552188 [1004ms]  v69: magic 0x194504000 id=/System/Library/PrivateFrameworks/AppleMediaServices.framework/AppleMediaServices
+1795882552198 [1015ms]  v69: magic 0x194118000 id=/System/Library/PrivateFrameworks/XCTTargetBootstrap.framework/XCTTargetBootstrap
+1795882552206 [1024ms]  v69: magic 0x19402c000 id=/System/Library/PrivateFrameworks/AXMediaUtilities.framework/AXMediaUtilities
+1795882552216 [1032ms]  v69: magic 0x193f64000 id=/System/Library/PrivateFrameworks/TextInput.framework/TextInput
+1795882552226 [1043ms]  v69: magic 0x1937fc000 id=/System/Library/Frameworks/Intents.framework/Intents
+1795882552238 [1052ms]  v69: magic 0x1936e4000 id=/System/Library/PrivateFrameworks/AuthKit.framework/AuthKit
+1795882552248 [1064ms]  v69: magic 0x19343c000 id=/usr/lib/libmecabra.dylib
+1795882552263 [1079ms]  v69: sweep 8191 0x190080000 magics=15
+1795882552286 [1102ms]  v69: sweep 16383 0x188080000 magics=20
+1795882552310 [1126ms]  v69: sweep 24575 0x180080000 magics=35

@@ -1,0 +1,11 @@
+1795882537830 [844ms]   v69: cands=96 named=1802b7dd4
+1795882537840 [853ms]   v69: predicted 0x20afc3000 magic=0x1907e42b
+1795882537852 [866ms]   v69: magic 0x197798000 id=/System/Library/PrivateFrameworks/Pegasus.framework/Pegasus
+1795882537865 [879ms]   v69: magic 0x19610c000 id=/System/Library/Frameworks/CallKit.framework/CallKit
+1795882537877 [891ms]   v69: magic 0x195644000 id=/System/Library/PrivateFrameworks/PlugInKit.framework/PlugInKit
+1795882537886 [902ms]   v69: magic 0x195478000 id=/System/Library/PrivateFrameworks/TelephonyUtilities.framework/TelephonyUtilities
+1795882537896 [910ms]   v69: magic 0x195048000 id=/System/Library/Frameworks/CoreVideo.framework/CoreVideo
+1795882537912 [923ms]   v69: magic 0x194504000 id=/System/Library/PrivateFrameworks/AppleMediaServices.framework/AppleMediaServices
+1795882537922 [935ms]   v69: magic 0x194118000 id=/System/Library/PrivateFrameworks/XCTTargetBootstrap.framework/XCTTargetBootstrap
+1795882537933 [946ms]   v69: magic 0x19402c000 id=/System/Library/PrivateFrameworks/AXMediaUtilities.framework/AXMediaUtilities
+1795882537944 [957ms]   v69: magic 0x193f64000 id=/System/Library/PrivateFrameworks/TextInput.framework/TextInput
