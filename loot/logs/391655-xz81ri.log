@@ -3576,3 +3576,45 @@
 1795884374227 [293ms]   v76: gateA=0
 1795884374238 [302ms]   v76: iPhone16,2_22G86 detA g=0 ctx=0x1e96a7300 raw=0x1f2c2d460 tab=no ts=0 kc=1
 1795884374249 [312ms]   v76: A failed, probing slide 0 last
+1795884540291 [3ms]     inside stage1_rce from worker
+1795884540302 [13ms]    attempt 1/6
+1795884540315 [25ms]    try aar/w
+1795884540429 [139ms]   success with 4 unit tries
+1795884540442 [154ms]   inside stage1_prim
+1795884540453 [164ms]   after setting up prims
+1795884540464 [175ms]   after gc disable
+1795884540475 [186ms]   v64: fn=0x10c941b60
+1795884540488 [199ms]   v64: fn+10 ERR
+1795884540499 [210ms]   v64: fn+18 ERR
+1795884540510 [221ms]   v64: fn+20 ERR
+1795884540525 [235ms]   v64: fallback base=0x198081000 id=
+1795884540537 [247ms]   jsc_base now: 0x198081000
+1795884540550 [260ms]   ios_version: 18,6
+1795884540563 [273ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795884540574 [284ms]   v73: named=1802b7dd4
+1795884540585 [296ms]   v76: dev=iPhone16,2_22G86 slideA=0x-2081000 align=0 magic=0xfeedfacf rows=1
+1795884540596 [307ms]   v77: vt=0x1f119a630 jsc=0x198081000 gfp=0x19902bfcc dgfp=-14c28f0 dtab=-2081000
+1795884540607 [318ms]   v77: magicSld=0xfeedfacf
+1795884540618 [329ms]   v77: magicNom=0xf85f8028
+1795884540629 [340ms]   v77: vtSld=0x1d0533a1e
+1795884540939 [3ms]     inside stage1_rce from worker
+1795884540952 [16ms]    attempt 1/6
+1795884540965 [29ms]    try aar/w
+1795884541143 [208ms]   success with 7 unit tries
+1795884541158 [223ms]   inside stage1_prim
+1795884541169 [234ms]   after setting up prims
+1795884541180 [245ms]   after gc disable
+1795884541191 [256ms]   v64: fn=0x10d901b60
+1795884541204 [269ms]   v64: fn+10 ERR
+1795884541214 [280ms]   v64: fn+18 ERR
+1795884541225 [290ms]   v64: fn+20 ERR
+1795884541239 [305ms]   v64: fallback base=0x198081000 id=
+1795884541250 [315ms]   jsc_base now: 0x198081000
+1795884541259 [328ms]   ios_version: 18,6
+1795884541272 [337ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795884541283 [348ms]   v73: named=1802b7dd4
+1795884541294 [360ms]   v76: dev=iPhone16,2_22G86 slideA=0x-2081000 align=0 magic=0xfeedfacf rows=1
+1795884541306 [371ms]   v77: vt=0x1f119a630 jsc=0x198081000 gfp=0x19902bfcc dgfp=-14c28f0 dtab=-2081000
+1795884541316 [382ms]   v77: magicSld=0xfeedfacf
+1795884541327 [393ms]   v77: magicNom=0xf85f8028
+1795884541338 [404ms]   v77: vtSld=0x1d0533a1e
