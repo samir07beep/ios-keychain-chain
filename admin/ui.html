@@ -1,168 +1,127 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>darksword // control</title>
 <style>
-:root{--bg:#0a0c0a;--pane:#101310;--line:#1e2a1e;--fg:#c9e6c9;--dim:#5d735d;--acc:#4ade80;--warn:#fbbf24;--bad:#f87171}
+:root{--bg:#0a0c0a;--pane:#101310;--line:#1e2a1e;--fg:#c9e6c9;--dim:#5d735d;--acc:#4ade80;--warn:#fbbf24;--bad:#f87171;--info:#7fb3ff}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
-header{display:flex;gap:14px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);background:#0d100d;position:sticky;top:0;z-index:5}
+header{display:flex;gap:12px;align-items:center;padding:9px 14px;border-bottom:1px solid var(--line);background:#0d100d;position:sticky;top:0;z-index:5}
 h1{font-size:12px;margin:0;letter-spacing:.18em;color:var(--acc)}
-.sp{flex:1}
-.pill{border:1px solid var(--line);padding:1px 8px;border-radius:2px;color:var(--dim)}
+.sp{flex:1}.pill{border:1px solid var(--line);padding:1px 7px;color:var(--dim)}
 .dot{width:7px;height:7px;border-radius:50%;background:var(--dim);display:inline-block}
 .dot.on{background:var(--acc);box-shadow:0 0 6px var(--acc)}
-main{display:grid;grid-template-columns:minmax(320px,1fr) 1.15fr;gap:1px;background:var(--line);height:calc(100vh - 46px - 88px)}
+main{display:grid;grid-template-columns:minmax(300px,1fr) 1.2fr;gap:1px;background:var(--line);height:calc(100vh - 44px - 86px)}
 #devices{background:var(--pane);overflow:auto;padding:10px;display:flex;flex-direction:column;gap:8px}
-aside{display:grid;grid-template-rows:1.25fr 1fr;gap:1px;background:var(--line);overflow:hidden}
+aside{display:grid;grid-template-rows:auto 1.3fr 1fr;gap:1px;background:var(--line);overflow:hidden}
 .pane{background:var(--pane);overflow:auto;padding:8px}
 .ptitle{font-size:10px;letter-spacing:.16em;color:var(--dim);margin:0 0 6px;display:flex;gap:8px;align-items:center}
-.card{border:1px solid var(--line);background:#0c0f0c;padding:8px;cursor:pointer;position:relative}
+.card{border:1px solid var(--line);background:#0c0f0c;padding:8px;cursor:pointer}
 .card.sel{border-color:var(--acc);box-shadow:inset 2px 0 0 var(--acc)}
-.card .top{display:flex;gap:8px;align-items:center}
+.card .top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .card .mid{color:var(--dim);margin-top:4px;word-break:break-all}
 .card .u{color:#8fb38f}
+.v{font-size:10px;padding:0 5px;border:1px solid;letter-spacing:.1em}
+.v.pwned{color:var(--acc);border-color:var(--acc)}.v.stuck{color:var(--bad);border-color:var(--bad)}
+.v.live{color:var(--info);border-color:var(--info)}.v.retry{color:var(--warn);border-color:var(--warn)}
+.v.new,.v.stale{color:var(--dim);border-color:var(--line)}
+.stages{display:flex;gap:3px;margin-top:6px;flex-wrap:wrap}
+.stages i{width:14px;height:4px;background:#1a221a;display:block}
+.stages i.on{background:var(--acc)}
 .btns{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}
 button{background:#141a14;color:var(--fg);border:1px solid var(--line);padding:2px 7px;font:inherit;font-size:11px;cursor:pointer}
 button:hover{border-color:var(--acc);color:var(--acc)}
 button.hot{border-color:#3a2a12;color:var(--warn)}
+button.on{border-color:var(--acc);color:var(--acc)}
 #logs div{white-space:pre-wrap;word-break:break-all}
-#logs .r{color:#7fb3ff}
+#logs .r{color:var(--info)}#logs .bad{color:var(--bad)}
 #loot div{display:flex;gap:8px;justify-content:space-between;border-bottom:1px dotted #17201a;padding:2px 0}
-#loot a{color:var(--fg);text-decoration:none;word-break:break-all}
-#loot a:hover{color:var(--acc)}
+#loot a{color:var(--fg);text-decoration:none;word-break:break-all}#loot a:hover{color:var(--acc)}
 #loot .sz{color:var(--dim);flex:none}
-footer{border-top:1px solid var(--line);background:#0d100d;padding:8px 12px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;height:88px;overflow:auto}
-input[type=text]{flex:1;min-width:220px;background:#0a0d0a;border:1px solid var(--line);color:var(--fg);padding:4px 7px;font:inherit}
+footer{border-top:1px solid var(--line);background:#0d100d;padding:7px 12px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;height:86px;overflow:auto}
+input[type=text]{flex:1;min-width:200px;background:#0a0d0a;border:1px solid var(--line);color:var(--fg);padding:4px 7px;font:inherit}
 input[type=text]:focus{outline:none;border-color:var(--acc)}
-.sel-name{color:var(--acc)}
+#strip{display:flex;gap:8px;align-items:center;padding:6px 8px;background:#0c0f0c;border-bottom:1px solid var(--line);flex-wrap:wrap}
+#strip b{color:var(--acc)}
 </style></head><body>
-<header>
-  <h1>DARKSWORD // CONTROL</h1>
-  <span class="pill"><span id="net" class="dot"></span> link</span>
-  <span class="pill">devices <b id="dc">0</b></span>
-  <span class="sp"></span>
-  <button id="pause">pause log</button>
-</header>
+<header><h1>DARKSWORD // CONTROL</h1><span class="pill"><span id="net" class="dot"></span> link</span>
+<span class="pill">targets <b id="dc">0</b></span><span class="sp"></span><button id="pause">pause</button></header>
 <main>
-  <section id="devices"><p class="ptitle">targets</p></section>
-  <aside>
-    <div class="pane"><p class="ptitle">live log <span id="lp" class="pill">auto</span></p><div id="logs"></div></div>
-    <div class="pane"><p class="ptitle">loot <button id="rf" style="font-size:10px">refresh</button></p><div id="loot"></div></div>
-  </aside>
-</main>
+<section id="devices"><p class="ptitle">targets</p></section>
+<aside>
+<div id="strip"><span id="selname">no target</span><span class="sp"></span>
+<button id="tlog" class="on">log</button><button id="tnotes">notes</button><button id="copy">copy</button></div>
+<div class="pane"><p class="ptitle">stream <span id="lp" class="pill">auto</span></p><div id="logs"></div></div>
+<div class="pane"><p class="ptitle">loot <button id="rf" style="font-size:10px">refresh</button><button id="all">all</button><span id="lcount" class="pill">0</span></p><div id="loot"></div></div>
+</aside></main>
 <footer>
-  <span class="sel-name" id="selname">no target</span>
-  <button data-k="eval">eval</button>
-  <button data-k="discover">discover</button>
-  <button data-k="status">status</button>
-  <button data-k="dumpkeychain">keychain</button>
-  <button data-k="dumpwifi">wifi</button>
-  <button data-k="dumpicloud">icloud</button>
-  <button data-k="dumpcookies">cookies</button>
-  <button data-k="persist" class="hot">persist</button>
-  <button data-k="rerun" class="hot">re-exploit</button>
-  <button data-k="reload">reload</button>
-  <button data-k="clear">clear state</button>
-  <input type="text" id="arg" placeholder="eval code / url">
-  <button id="send">send</button>
+<span id="selname2" style="color:#4ade80">-</span>
+<button data-k="eval">eval</button><button data-k="discover">discover</button><button data-k="status">status</button>
+<button data-k="dumpkeychain">keychain</button><button data-k="dumpwifi">wifi</button><button data-k="dumpicloud">icloud</button>
+<button data-k="dumpcookies">cookies</button><button data-k="persist" class="hot">persist</button>
+<button data-k="rerun" class="hot">re-exploit</button><button data-k="reload">reload</button><button data-k="clear">clear state</button>
+<input type="text" id="arg" placeholder="eval code / url"><button id="send">send</button>
 </footer>
 <script>
-let sel = null, paused = false, devs = [];
-const $ = s => document.querySelector(s);
-const logs = $('#logs'), loot = $('#loot');
-
-function esc(s){ return String(s).replace(/[&<>]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
-function addLog(line, cls){
-  if (paused) return;
-  const d = document.createElement('div');
-  if (cls) d.className = cls;
-  d.textContent = line;
-  logs.appendChild(d);
-  while (logs.children.length > 1200) logs.removeChild(logs.firstChild);
-  logs.scrollTop = logs.scrollHeight;
-}
-
+let sel=null,paused=false,devs=[],mode='log',showAll=false;
+const STAGES=['start','jsc','slide','map','find','worker','prim1','prim2','stage2'];
+const $=s=>document.querySelector(s),logs=$('#logs'),loot=$('#loot');
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const sz=n=>n>1048576?(n/1048576).toFixed(1)+'M':n>1024?(n/1024).toFixed(0)+'k':n+'B';
+const ago=t=>{ if(!t)return 'never'; const s=(Date.now()-t)/1000;
+  return s<60?Math.round(s)+'s':s<3600?Math.round(s/60)+'m':Math.round(s/3600)+'h'; };
+function put(line,cls,force){ if(paused&&!force)return; const d=document.createElement('div'); if(cls)d.className=cls;
+  d.textContent=line; logs.appendChild(d); while(logs.children.length>1500)logs.removeChild(logs.firstChild);
+  logs.scrollTop=logs.scrollHeight; }
 function render(){
-  const box = $('#devices');
-  box.querySelectorAll('.card').forEach(e => e.remove());
-  $('#dc').textContent = devs.length;
-  for (const d of devs){
-    const i = d.info || {};
-    const c = document.createElement('div');
-    c.className = 'card' + (sel === d.id ? ' sel' : '');
-    c.innerHTML =
-      '<div class="top"><span class="dot ' + (d.online ? 'on' : '') + '"></span>' +
-      '<b>' + esc(i.model || 'unknown') + '</b><span class="pill">' + esc(i.ios || '?') + '</span>' +
-      '<span class="sp"></span><span class="pill">' + esc(d.ip || '-') + '</span></div>' +
-      '<div class="mid">' + esc(d.id) + ' Â· seen ' + new Date(d.last).toLocaleTimeString() + ' Â· cmds ' + (d.cmds || 0) + '</div>' +
-      '<div class="mid u">' + esc((i.url || '').slice(0, 120)) + '</div>' +
-      '<div class="mid">' + esc(i.w + 'x' + i.h + ' dpr' + i.dpr + ' Â· ' + (i.platform || '') + ' Â· ' + (i.lang || '')) + '</div>' +
-      '<div class="btns">' +
-      ['discover','status','dumpkeychain','dumpwifi','dumpicloud','dumpcookies','persist','rerun','reload','clear']
-        .map(k => '<button data-k="' + k + '">' + k.replace('dump','') + '</button>').join('') +
-      '</div>';
-    c.onclick = e => {
-      sel = d.id;
-      $('#selname').textContent = (i.model || d.id);
-      render();
-      if (e.target.dataset.k) push(e.target.dataset.k, '');
-    };
-    box.appendChild(c);
-  }
+  const box=$('#devices'); box.querySelectorAll('.card').forEach(e=>e.remove()); $('#dc').textContent=devs.length;
+  for(const d of devs){ const i=d.info||{}; const c=document.createElement('div');
+    c.className='card'+(sel===d.id?' sel':'');
+    const bars=STAGES.map((s,k)=>'<i class="'+(d.stageIdx>=k?'on':'')+'"></i>').join('');
+    c.innerHTML='<div class="top"><span class="dot '+(d.online?'on':'')+'"></span><b>'+esc(i.model||'unknown')+'</b>'+
+      '<span class="pill">'+esc(i.ios||'?')+'</span><span class="v '+esc(d.verdict)+'">'+esc(d.verdict)+'</span>'+
+      '<span class="sp"></span><span class="pill">'+esc(d.ip||'-')+'</span></div>'+
+      '<div class="stages">'+bars+'</div>'+
+      '<div class="mid">'+esc(d.id.slice(0,18))+' · tested '+ago(d.tested)+' · cmds '+d.cmds+' · loot '+d.files+'</div>'+
+      '<div class="mid u">'+esc((i.url||'').slice(0,110))+'</div>'+
+      '<div class="btns">'+['discover','status','dumpkeychain','persist','rerun','reload']
+        .map(k=>'<button data-k="'+k+'">'+k.replace('dump','')+'</button>').join('')+'</div>';
+    c.onclick=e=>{ sel=d.id; $('#selname').textContent=i.model||d.id; $('#selname2').textContent=i.model||d.id;
+      logs.innerHTML=''; render(); lootRefresh();
+      if(e.target.dataset.k) push(e.target.dataset.k,''); else getStream(); };
+    box.appendChild(c); }
 }
-
-async function refresh(){
-  try {
-    const r = await fetch('/api/state');
-    const j = await r.json();
-    devs = j.devices || [];
-    render();
-  } catch (e) { $('#net').classList.remove('on'); }
-}
-
-async function push(kind, arg){
-  if (!sel) return addLog('! no target selected');
-  try {
-    const r = await fetch('/api/push', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ id: sel, kind, arg }) });
-    const j = await r.json();
-    if (!j.ok) addLog('! push failed: ' + (j.err || r.status));
-    else addLog('> ' + kind + (arg ? ' ' + arg : ''), 'r');
-  } catch (e) { addLog('! push error ' + e); }
-}
-
+async function refresh(){ try{ const j=await (await fetch('/api/state')).json(); devs=j.devices||[]; render(); $('#net').classList.add('on'); }
+  catch(e){ $('#net').classList.remove('on'); } }
+async function getStream(){ if(!sel)return; const j=await (await fetch('/api/device/'+encodeURIComponent(sel))).json();
+  logs.innerHTML=''; const src=mode==='notes'?j.notes:j.log;
+  if(!src||!src.length){ put(mode==='notes'?'(no notes)':'(no log)','',true); return; }
+  for(const l of src) put(l,mode==='notes'?'r':/HIT|worker|V41/.test(l)?'r':/no worker|Error/.test(l)?'bad':'',true); }
+async function push(kind,arg){ if(!sel)return put('! no target','bad',true);
+  const r=await fetch('/api/push',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({id:sel,kind,arg})});
+  const j=await r.json(); put(j.ok?'> '+kind+(arg?' '+arg:''):'! push '+(j.err||r.status),j.ok?'r':'bad',true); }
 async function lootRefresh(){
-  try {
-    const r = await fetch('/api/loot');
-    const j = await r.json();
-    loot.innerHTML = '';
-    for (const f of (j.files || [])){
-      const d = document.createElement('div');
-      d.innerHTML = '<a href="/loot/' + f.p.split('/').map(encodeURIComponent).join('/') + '" target="_blank">' + esc(f.p) + '</a><span class="sz">' + f.sz(f.size) + '</span>';
-      loot.appendChild(d);
-    }
-    if (!j.files || !j.files.length) loot.innerHTML = '<div style="color:#5d735d">empty</div>';
-  } catch (e) {}
-}
-function sz(n){ return n > 1048576 ? (n/1048576).toFixed(1)+'M' : n > 1024 ? (n/1024).toFixed(0)+'k' : n+'B'; }
-
-$('#pause').onclick = () => { paused = !paused; $('#pause').textContent = paused ? 'resume log' : 'pause log'; $('#lp').textContent = paused ? 'paused' : 'auto'; };
-$('#rf').onclick = lootRefresh;
-$('#send').onclick = () => { const k = $('#arg').value.trim(); if (!k) return; push('eval', k); $('#arg').value = ''; };
-$('#arg').onkeydown = e => { if (e.key === 'Enter') $('#send').click(); };
-document.querySelectorAll('footer button[data-k]').forEach(b => b.onclick = () => push(b.dataset.k, b.dataset.k === 'eval' ? $('#arg').value : ''));
-
-const es = new EventSource('/api/stream');
-es.addEventListener('hello', () => $('#net').classList.add('on'));
-es.addEventListener('log', e => addLog(JSON.parse(e.data).line));
-es.addEventListener('result', e => {
-  const r = JSON.parse(e.data);
-  addLog('<= [' + r.dev + '] ' + r.out, 'r');
-  lootRefresh();
-});
-es.addEventListener('devices', () => refresh());
-es.addEventListener('beat', () => refresh());
-es.onerror = () => $('#net').classList.remove('on');
-
-refresh(); lootRefresh();
-setInterval(refresh, 5000);
-setInterval(lootRefresh, 10000);
+  if(!sel&&!showAll){ loot.innerHTML='<div style="color:#5d735d">select a target</div>'; $('#lcount').textContent='0'; return; }
+  try{ const j=await (await fetch('/api/loot'+(showAll?'':'?dev='+encodeURIComponent(sel)))).json(); const f=j.files||[];
+    $('#lcount').textContent=f.length; loot.innerHTML='';
+    if(!f.length) loot.innerHTML='<div style="color:#5d735d">none</div>';
+    for(const x of f){ const d=document.createElement('div'); const a=document.createElement('a');
+      a.href='/loot/'+x.p.split('/').map(encodeURIComponent).join('/'); a.target='_blank';
+      a.textContent=showAll?x.p:x.p.split('/').pop();
+      const s=document.createElement('span'); s.className='sz'; s.textContent=sz(x.size);
+      d.appendChild(a); d.appendChild(s); loot.appendChild(d); } }catch(e){} }
+$('#pause').onclick=()=>{ paused=!paused; $('#pause').textContent=paused?'resume':'pause'; $('#lp').textContent=paused?'paused':'auto'; };
+$('#rf').onclick=lootRefresh;
+$('#all').onclick=()=>{ showAll=!showAll; $('#all').className=showAll?'on':''; lootRefresh(); };
+$('#tlog').onclick=()=>{ mode='log'; $('#tlog').className='on'; $('#tnotes').className=''; getStream(); };
+$('#tnotes').onclick=()=>{ mode='notes'; $('#tnotes').className='on'; $('#tlog').className=''; getStream(); };
+$('#copy').onclick=()=>navigator.clipboard.writeText(logs.innerText);
+$('#send').onclick=()=>{ const k=$('#arg').value.trim(); if(!k)return; push('eval',k); $('#arg').value=''; };
+$('#arg').onkeydown=e=>{ if(e.key==='Enter')$('#send').click(); };
+document.querySelectorAll('footer button[data-k]').forEach(b=>b.onclick=()=>push(b.dataset.k,''));
+const es=new EventSource('/api/stream');
+es.addEventListener('hello',()=>$('#net').classList.add('on'));
+es.addEventListener('log',e=>{ const d=JSON.parse(e.data); const t=devs.find(x=>x.id===sel);
+  if(t&&d.sid&&t.sid&&d.sid!==t.sid)return; if(mode!=='log')return; put(d.line); });
+es.addEventListener('result',e=>{ const r=JSON.parse(e.data); put('<= '+r.out,'r',true); lootRefresh(); });
+es.addEventListener('beat',()=>refresh()); es.onerror=()=>$('#net').classList.remove('on');
+refresh(); setInterval(refresh,4000); setInterval(lootRefresh,8000);
 </script></body></html>
