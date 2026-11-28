@@ -3244,3 +3244,96 @@
 1795883139311 [3ms]     inside stage1_rce from worker
 1795883139322 [14ms]    attempt 1/6
 1795883139334 [26ms]    try aar/w
+1795883261098 [3ms]     inside stage1_rce from worker
+1795883261109 [13ms]    attempt 1/6
+1795883261119 [24ms]    try aar/w
+1795883261249 [154ms]   success with 5 unit tries
+1795883261262 [167ms]   inside stage1_prim
+1795883261273 [177ms]   after setting up prims
+1795883261284 [188ms]   after gc disable
+1795883261295 [199ms]   v64: fn=0x10e8e1b60
+1795883261307 [212ms]   v64: fn+10 ERR
+1795883261317 [222ms]   v64: fn+18 ERR
+1795883261328 [232ms]   v64: fn+20 ERR
+1795883261341 [246ms]   v64: fallback base=0x198081000 id=
+1795883261352 [257ms]   jsc_base now: 0x198081000
+1795883261363 [268ms]   ios_version: 18,6
+1795883261375 [280ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795883261388 [292ms]   v73: named=1802b7dd4
+1795883261400 [305ms]   v73: iPhone16,2_22G86 detA ctx=0x1e96a7300 raw=0x1f2c2d460 inr=true len=0 want=0x1ef119630
+1795883261408 [315ms]   v73: iPhone16,2_22G86 det0 ctx=0x1eb728300 raw=0x1e6443528 inr=true len=1 e0=0x1f2e207d0 want=0x1f119a630
+1795883261942 [3ms]     inside stage1_rce from worker
+1795883261954 [15ms]    attempt 1/6
+1795883261965 [26ms]    try aar/w
+1795883262062 [123ms]   success with 3 unit tries
+1795883262076 [137ms]   inside stage1_prim
+1795883262088 [148ms]   after setting up prims
+1795883262099 [160ms]   after gc disable
+1795883262111 [171ms]   v64: fn=0x10c901b60
+1795883262128 [186ms]   v64: fn+10 ERR
+1795883262139 [199ms]   v64: fn+18 ERR
+1795883262150 [211ms]   v64: fn+20 ERR
+1795883262163 [225ms]   v64: fallback base=0x198081000 id=
+1795883262175 [236ms]   jsc_base now: 0x198081000
+1795883262186 [247ms]   ios_version: 18,6
+1795883262198 [260ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795883262210 [271ms]   v73: named=1802b7dd4
+1795883262221 [282ms]   v73: iPhone16,2_22G86 detA ctx=0x1e96a7300 raw=0x1f2c2d460 inr=true len=0 want=0x1ef119630
+1795883262232 [293ms]   v73: iPhone16,2_22G86 det0 ctx=0x1eb728300 raw=0x1e6443528 inr=true len=1 e0=0x1f2e207d0 want=0x1f119a630
+1795883274705 [3ms]     inside stage1_rce from worker
+1795883274716 [14ms]    attempt 1/6
+1795883274727 [25ms]    try aar/w
+1795883274899 [197ms]   success with 7 unit tries
+1795883274911 [210ms]   inside stage1_prim
+1795883274922 [220ms]   after setting up prims
+1795883274933 [231ms]   after gc disable
+1795883274943 [242ms]   v64: fn=0x110961b60
+1795883274954 [254ms]   v64: fn+10 ERR
+1795883274965 [263ms]   v64: fn+18 ERR
+1795883274975 [274ms]   v64: fn+20 ERR
+1795883274988 [287ms]   v64: fallback base=0x198081000 id=
+1795883274999 [297ms]   jsc_base now: 0x198081000
+1795883275010 [309ms]   ios_version: 18,6
+1795883275022 [321ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795883275032 [331ms]   v73: named=1802b7dd4
+1795883275041 [340ms]   v73: iPhone16,2_22G86 detA ctx=0x1e96a7300 raw=0x1f2c2d460 inr=true len=0 want=0x1ef119630
+1795883275052 [350ms]   v73: iPhone16,2_22G86 det0 ctx=0x1eb728300 raw=0x1e6443528 inr=true len=1 e0=0x1f2e207d0 want=0x1f119a630
+1795883275605 [3ms]     inside stage1_rce from worker
+1795883275617 [15ms]    attempt 1/6
+1795883275633 [30ms]    try aar/w
+1795883276162 [562ms]   success with 29 unit tries
+1795883276175 [574ms]   inside stage1_prim
+1795883276187 [584ms]   after setting up prims
+1795883276198 [595ms]   after gc disable
+1795883276206 [607ms]   v64: fn=0x10c941b60
+1795883276218 [617ms]   v64: fn+10 ERR
+1795883276230 [627ms]   v64: fn+18 ERR
+1795883276241 [638ms]   v64: fn+20 ERR
+1795883276253 [652ms]   v64: fallback base=0x198081000 id=
+1795883276264 [662ms]   jsc_base now: 0x198081000
+1795883276277 [675ms]   ios_version: 18,6
+1795883276289 [687ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795883276302 [697ms]   v73: named=1802b7dd4
+1795883276313 [712ms]   v73: iPhone16,2_22G86 detA ctx=0x1e96a7300 raw=0x1f2c2d460 inr=true len=0 want=0x1ef119630
+1795883276323 [722ms]   v73: iPhone16,2_22G86 det0 ctx=0x1eb728300 raw=0x1e6443528 inr=true len=1 e0=0x1f2e207d0 want=0x1f119a630
+1795883283709 [2ms]     inside stage1_rce from worker
+1795883283718 [13ms]    attempt 1/6
+1795883283727 [21ms]    try aar/w
+1795883284089 [376ms]   success with 18 unit tries
+1795883284111 [405ms]   inside stage1_prim
+1795883284120 [415ms]   after setting up prims
+1795883284130 [423ms]   after gc disable
+1795883284141 [433ms]   v64: fn=0x111941b60
+1795883284153 [446ms]   v64: fn+10 ERR
+1795883284162 [456ms]   v64: fn+18 ERR
+1795883284173 [466ms]   v64: fn+20 ERR
+1795883284186 [479ms]   v64: fallback base=0x198081000 id=
+1795883284196 [489ms]   jsc_base now: 0x198081000
+1795883284206 [500ms]   ios_version: 18,6
+1795883284220 [513ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795883284230 [523ms]   v73: named=1802b7dd4
+1795883284242 [534ms]   v73: iPhone16,2_22G86 detA ctx=0x1e96a7300 raw=0x1f2c2d460 inr=true len=0 want=0x1ef119630
+1795883284253 [546ms]   v73: iPhone16,2_22G86 det0 ctx=0x1eb728300 raw=0x1e6443528 inr=true len=1 e0=0x1f2e207d0 want=0x1f119a630
+1795883284817 [3ms]     inside stage1_rce from worker
+1795883284829 [16ms]    attempt 1/6
+1795883284847 [30ms]    try aar/w
