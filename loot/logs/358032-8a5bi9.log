@@ -1,0 +1,17 @@
+1795884359465 [1101ms]  success with 28 unit tries
+1795884359478 [1113ms]  inside stage1_prim
+1795884359486 [1124ms]  after setting up prims
+1795884359496 [1132ms]  after gc disable
+1795884359507 [1142ms]  v64: fn=0x110941b60
+1795884359520 [1155ms]  v64: fn+10 ERR
+1795884359530 [1166ms]  v64: fn+18 ERR
+1795884359541 [1176ms]  v64: fn+20 ERR
+1795884359554 [1190ms]  v64: fallback base=0x198081000 id=
+1795884359565 [1200ms]  jsc_base now: 0x198081000
+1795884359577 [1212ms]  ios_version: 18,6
+1795884359589 [1225ms]  v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795884359600 [1235ms]  v73: named=1802b7dd4
+1795884359611 [1246ms]  v76: dev=iPhone16,2_22G86 slideA=0x-2081000 align=0 magic=0xfeedfacf rows=1
+1795884359622 [1257ms]  v76: gateA=0
+1795884359633 [1268ms]  v76: iPhone16,2_22G86 detA g=0 ctx=0x1e96a7300 raw=0x1f2c2d460 tab=no ts=0 kc=1
+1795884359644 [1279ms]  v76: A failed, probing slide 0 last
