@@ -2282,3 +2282,91 @@
 1795881840659 [894ms]   v62: iPhone13,1_22G90 slide=0x-207d000 hdr=false
 1795881841208 [1442ms]  pc[0]: 0x78a94657f6 (page scan below)
 1795881841219 [1454ms]  ptrfix: low=0xa94657f6 off=0x6988 hi0=0x1 cands=0x2,0x1,0x3,0x19
+1795882100000 [3ms]     inside stage1_rce from worker
+1795882100011 [16ms]    attempt 1/6
+1795882100024 [27ms]    try aar/w
+1795882100196 [199ms]   success with 7 unit tries
+1795882100209 [214ms]   inside stage1_prim
+1795882100219 [224ms]   after setting up prims
+1795882100227 [234ms]   after gc disable
+1795882100236 [242ms]   v64: fn=0x10f9a1b60
+1795882100248 [254ms]   v64: fn+10 ERR
+1795882100258 [264ms]   v64: fn+18 ERR
+1795882100269 [274ms]   v64: fn+20 ERR
+1795882100283 [289ms]   v64: fallback base=0x198081000 id=
+1795882100295 [299ms]   jsc_base now: 0x198081000
+1795882100306 [310ms]   ios_version: 18,6
+1795882100318 [322ms]   v66: ncmds=20 symoff=2163906912 nsyms=50036 isymoff=2059535652 sects=1
+1795882100332 [333ms]   v66: le=0x1feb50000 symTab=0x204fa9960
+1795882100342 [347ms]   v66: sect 0x1e88bc8b0 n=803
+1795882100357 [362ms]   v66: NAME _pthread_create slot=0x1e88bd6b8 raw=0x1802b7dd4 -> reject
+1795882100368 [373ms]   v66: cand 0x18006ac00 reject
+1795882100376 [383ms]   v66: cand 0x18006adc0 reject
+1795882100387 [391ms]   v66: cand 0x180069674 reject
+1795882100399 [402ms]   v66: cand 0x180069714 reject
+1795882100410 [414ms]   v66: cand 0x18006a074 reject
+1795882100421 [426ms]   v66: cand 0x18006a114 reject
+1795882100432 [437ms]   v66: cand 0x18006a1b4 reject
+1795882100444 [448ms]   v66: cand 0x18006a254 reject
+1795882100455 [459ms]   v66: cand 0x18006a2f4 reject
+1795882100466 [470ms]   v66: cand 0x18006a394 reject
+1795882100477 [481ms]   v66: cand 0x18006a434 reject
+1795882100488 [492ms]   v66: cand 0x18006a4d4 reject
+1795882100499 [503ms]   v66: cand 0x180069b74 reject
+1795882100512 [514ms]   v66: cand 0x180069048 reject
+1795882100524 [528ms]   v66: cand 0x180069084 reject
+1795882100535 [539ms]   v66: cand 0x180069408 reject
+1795882100831 [3ms]     inside stage1_rce from worker
+1795882100843 [15ms]    attempt 1/6
+1795882100854 [27ms]    try aar/w
+1795882113675 [3ms]     inside stage1_rce from worker
+1795882113686 [14ms]    attempt 1/6
+1795882113697 [26ms]    try aar/w
+1795882114373 [3ms]     inside stage1_rce from worker
+1795882114388 [17ms]    attempt 1/6
+1795882114401 [31ms]    try aar/w
+1795882122774 [2ms]     inside stage1_rce from worker
+1795882122785 [13ms]    attempt 1/6
+1795882122795 [24ms]    try aar/w
+1795882123474 [3ms]     inside stage1_rce from worker
+1795882123486 [14ms]    attempt 1/6
+1795882123497 [26ms]    try aar/w
+1795882123643 [171ms]   success with 6 unit tries
+1795882123655 [184ms]   inside stage1_prim
+1795882123667 [195ms]   after setting up prims
+1795882123678 [207ms]   after gc disable
+1795882123687 [217ms]   v64: fn=0x10e8c1b60
+1795882123699 [227ms]   v64: fn+10 ERR
+1795882123708 [237ms]   v64: fn+18 ERR
+1795882123719 [247ms]   v64: fn+20 ERR
+1795882123732 [260ms]   v64: fallback base=0x198081000 id=
+1795882123742 [270ms]   jsc_base now: 0x198081000
+1795882123752 [281ms]   ios_version: 18,6
+1795882123763 [291ms]   v66: ncmds=20 symoff=2163906912 nsyms=50036 isymoff=2059535652 sects=1
+1795882123773 [301ms]   v66: le=0x1feb50000 symTab=0x204fa9960
+1795882123785 [311ms]   v66: sect 0x1e88bc8b0 n=803
+1795882123797 [325ms]   v66: NAME _pthread_create slot=0x1e88bd6b8 raw=0x1802b7dd4 -> reject
+1795882123807 [336ms]   v66: cand 0x18006ac00 reject
+1795882123817 [345ms]   v66: cand 0x18006adc0 reject
+1795882123825 [355ms]   v66: cand 0x180069674 reject
+1795882123833 [363ms]   v66: cand 0x180069714 reject
+1795882123843 [371ms]   v66: cand 0x18006a074 reject
+1795882123853 [381ms]   v66: cand 0x18006a114 reject
+1795882123864 [392ms]   v66: cand 0x18006a1b4 reject
+1795882123874 [402ms]   v66: cand 0x18006a254 reject
+1795882123882 [412ms]   v66: cand 0x18006a2f4 reject
+1795882123892 [420ms]   v66: cand 0x18006a394 reject
+1795882123899 [429ms]   v66: cand 0x18006a434 reject
+1795882123909 [438ms]   v66: cand 0x18006a4d4 reject
+1795882123920 [448ms]   v66: cand 0x180069b74 reject
+1795882123930 [458ms]   v66: cand 0x180069048 reject
+1795882123940 [469ms]   v66: cand 0x180069084 reject
+1795882123950 [479ms]   v66: cand 0x180069408 reject
+1795882123963 [492ms]   v66: brute slots seen=60
+1795882123975 [503ms]   v66: no device for le=0x34000
+1795882123986 [514ms]   RESOLVE FAIL pc=0x1026ce568 ios=18.6
+1795882123996 [525ms]   attempt 1 threw: Error: device unresolved
+1795882124006 [535ms]   attempt 1 failed
+1795882124017 [545ms]   attempt 2/6
+1795882124028 [556ms]   try aar/w
+1795882124607 [1135ms]  failed _make_rw ... retry
