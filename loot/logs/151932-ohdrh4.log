@@ -1,0 +1,46 @@
+1795881153013 [864ms]   v61: iPhone14,4_22G90 slide=0x-207d000 gate=false
+1795881153023 [874ms]   v61: iPhone14,5_22G90 slide=0x-207d000 gate=false
+1795881153033 [886ms]   v61: iPhone14,6_22G90 slide=0x-207d000 gate=false
+1795881153043 [894ms]   v61: iPhone14,7_22G90 slide=0x-207d000 gate=false
+1795881153054 [904ms]   v61: iPhone14,8_22G90 slide=0x-207d000 gate=false
+1795881153066 [916ms]   v61: iPhone15,2_22G90 slide=0x-2081000 gate=false
+1795881153075 [927ms]   v61: iPhone15,3_22G90 slide=0x-2081000 gate=false
+1795881153087 [937ms]   v61: iPhone15,4_22G90 slide=0x-207d000 gate=false
+1795881153098 [949ms]   v61: iPhone15,5_22G90 slide=0x-207d000 gate=false
+1795881153109 [959ms]   v61: iPhone16,1_22G90 slide=0x-2081000 gate=false
+1795881153119 [970ms]   v61: iPhone16,2_22G90 slide=0x-2081000 gate=false
+1795881153128 [980ms]   v61: iPhone17,1_22G90 slide=0x-2081000 gate=false
+1795881153138 [990ms]   v61: iPhone17,2_22G90 slide=0x-2081000 gate=false
+1795881153148 [1000ms]  v61: iPhone17,3_22G90 slide=0x-207d000 gate=false
+1795881153157 [1010ms]  v61: iPhone17,4_22G90 slide=0x-207d000 gate=false
+1795881153167 [1018ms]  v61: iPhone17,5_22G90 slide=0x-207d000 gate=false
+1795881153177 [1028ms]  v61: iPhone11,2_4_6_22G100 slide=0x-207d000 gate=false
+1795881153188 [1039ms]  v61: iPhone11,8_22G100 slide=0x-207d000 gate=false
+1795881153198 [1049ms]  v61: iPhone12,1_22G100 slide=0x-207d000 gate=false
+1795881153210 [1061ms]  v61: iPhone12,3_5_22G100 slide=0x-207d000 gate=false
+1795881153220 [1071ms]  v61: iPhone12,8_22G100 slide=0x-207d000 gate=false
+1795881153230 [1081ms]  v61: iPhone13,1_22G100 slide=0x-207d000 gate=false
+1795881153240 [1091ms]  v61: iPhone13,2_3_22G100 slide=0x-207d000 gate=false
+1795881153250 [1101ms]  v61: iPhone13,4_22G100 slide=0x-207d000 gate=false
+1795881153260 [1111ms]  v61: iPhone14,2_22G100 slide=0x-207d000 gate=false
+1795881153270 [1121ms]  v61: iPhone14,3_22G100 slide=0x-207d000 gate=false
+1795881153278 [1131ms]  v61: iPhone14,4_22G100 slide=0x-207d000 gate=false
+1795881153287 [1139ms]  v61: iPhone14,5_22G100 slide=0x-207d000 gate=false
+1795881153297 [1148ms]  v61: iPhone14,6_22G100 slide=0x-207d000 gate=false
+1795881153308 [1158ms]  v61: iPhone14,7_22G100 slide=0x-207d000 gate=false
+1795881153318 [1169ms]  v61: iPhone14,8_22G100 slide=0x-207d000 gate=false
+1795881153328 [1179ms]  v61: iPhone15,2_22G100 slide=0x-2081000 gate=false
+1795881153338 [1189ms]  v61: iPhone15,3_22G100 slide=0x-2081000 gate=false
+1795881153348 [1199ms]  v61: iPhone15,4_22G100 slide=0x-207d000 gate=false
+1795881153358 [1210ms]  v61: iPhone15,5_22G100 slide=0x-207d000 gate=false
+1795881153366 [1219ms]  v61: iPhone16,1_22G100 slide=0x-2081000 gate=false
+1795881153376 [1227ms]  v61: iPhone16,2_22G100 slide=0x-2081000 gate=false
+1795881153388 [1237ms]  v61: iPhone17,1_22G100 slide=0x-2081000 gate=false
+1795881153398 [1249ms]  v61: iPhone17,2_22G100 slide=0x-2081000 gate=false
+1795881153409 [1259ms]  v61: iPhone17,3_22G100 slide=0x-207d000 gate=false
+1795881153420 [1270ms]  v61: iPhone17,4_22G100 slide=0x-207d000 gate=false
+1795881153430 [1282ms]  v61: iPhone17,5_22G100 slide=0x-207d000 gate=false
+1795881153442 [1292ms]  v61: no device passed
+1795881153453 [1304ms]  pc[0] reading 0x78a94657f6
+1795881153464 [1315ms]  pc[0]: 0x78a94657f6 (page scan below)
+1795881153475 [1326ms]  ptrfix: low=0xa94657f6 off=0x6988 hi0=0x1 cands=0x2,0x1,0x3,0x19

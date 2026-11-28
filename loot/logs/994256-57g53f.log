@@ -1,0 +1,12 @@
+1795880995327 [846ms]     lc[1] cmd=0x19 size=872 nm=__DATA_CONST
+1795880995338 [857ms]     lc[2] cmd=0x19 size=472 nm=__DATA
+1795880995349 [868ms]     lc[3] cmd=0x19 size=72 nm=__LINKEDIT
+1795880995360 [879ms]     lc[4] cmd=0xd size=96 nm=/System/Library/Framewor
+1795880995371 [890ms]     lc[5] cmd=0x80000033 size=16 nm=h^)|Pd
+1795880995382 [901ms]     lc[6] cmd=0x2 size=24 nm=`t
+1795880995394 [912ms]     lc[7] cmd=0xb size=80 nm=
+1795880996330 [1849ms]  v60: iPhone17,5_22G100 gate=false
+1795880996340 [1859ms]  v60: gate rejected every device at slide 0x-207d000
+1795880996351 [1870ms]  pc[0] reading 0x78a94657f6
+1795880996364 [1883ms]  pc[0]: 0x78a94657f6 (page scan below)
+1795880996377 [1895ms]  ptrfix: low=0xa94657f6 off=0x6988 hi0=0x1 cands=0x2,0x1,0x3,0x19
