@@ -2370,3 +2370,60 @@
 1795882124017 [545ms]   attempt 2/6
 1795882124028 [556ms]   try aar/w
 1795882124607 [1135ms]  failed _make_rw ... retry
+1795882293408 [3ms]     inside stage1_rce from worker
+1795882293419 [14ms]    attempt 1/6
+1795882293431 [26ms]    try aar/w
+1795882293675 [270ms]   success with 5 unit tries
+1795882293688 [283ms]   inside stage1_prim
+1795882293698 [293ms]   after setting up prims
+1795882293709 [304ms]   after gc disable
+1795882293720 [315ms]   v64: fn=0x10e86db60
+1795882293732 [328ms]   v64: fn+10 ERR
+1795882293744 [338ms]   v64: fn+18 ERR
+1795882293754 [349ms]   v64: fn+20 ERR
+1795882293782 [376ms]   v64: fallback base=0x198081000 id=
+1795882293794 [388ms]   jsc_base now: 0x198081000
+1795882293805 [400ms]   ios_version: 18,6
+1795882293816 [410ms]   v67: ncmds=20 nsyms=50036 sects=1 baseVm=198081000
+1795882293827 [422ms]   v67: sect 0x1e88bc8b0 n=803 ind=6
+1795882293842 [437ms]   v67: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882293854 [449ms]   v67: cands=220 named=1802b7dd4
+1795882294547 [3ms]     inside stage1_rce from worker
+1795882294558 [15ms]    attempt 1/6
+1795882294571 [27ms]    try aar/w
+1795882294769 [225ms]   success with 7 unit tries
+1795882294782 [238ms]   inside stage1_prim
+1795882294794 [250ms]   after setting up prims
+1795882294808 [261ms]   after gc disable
+1795882294820 [275ms]   v64: fn=0x10e901b60
+1795882294832 [289ms]   v64: fn+10 ERR
+1795882294844 [300ms]   v64: fn+18 ERR
+1795882294856 [312ms]   v64: fn+20 ERR
+1795882294871 [327ms]   v64: fallback base=0x198081000 id=
+1795882294882 [338ms]   jsc_base now: 0x198081000
+1795882294893 [350ms]   ios_version: 18,6
+1795882294905 [361ms]   v67: ncmds=20 nsyms=50036 sects=1 baseVm=198081000
+1795882294916 [372ms]   v67: sect 0x1e88bc8b0 n=803 ind=6
+1795882294930 [387ms]   v67: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882294943 [399ms]   v67: cands=220 named=1802b7dd4
+1795882306082 [3ms]     inside stage1_rce from worker
+1795882306092 [13ms]    attempt 1/6
+1795882306102 [23ms]    try aar/w
+1795882306816 [3ms]     inside stage1_rce from worker
+1795882306828 [14ms]    attempt 1/6
+1795882306840 [26ms]    try aar/w
+1795882307072 [259ms]   success with 12 unit tries
+1795882307086 [272ms]   inside stage1_prim
+1795882307096 [283ms]   after setting up prims
+1795882307107 [294ms]   after gc disable
+1795882307117 [304ms]   v64: fn=0x10c3a1b60
+1795882307129 [317ms]   v64: fn+10 ERR
+1795882307140 [327ms]   v64: fn+18 ERR
+1795882307151 [338ms]   v64: fn+20 ERR
+1795882307164 [351ms]   v64: fallback base=0x198081000 id=
+1795882307176 [362ms]   jsc_base now: 0x198081000
+1795882307188 [374ms]   ios_version: 18,6
+1795882307199 [386ms]   v67: ncmds=20 nsyms=50036 sects=1 baseVm=198081000
+1795882307210 [397ms]   v67: sect 0x1e88bc8b0 n=803 ind=6
+1795882307223 [411ms]   v67: NAME _pthread_create slot=0x1e88bd6b8 val=0x1802b7dd4
+1795882307235 [423ms]   v67: cands=220 named=1802b7dd4
