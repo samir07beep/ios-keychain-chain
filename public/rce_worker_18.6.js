@@ -9503,36 +9503,46 @@ if (!device_model) {
           print(`contexts_lenght:${contexts_length.hex()}`);           try { print("V27 ctxent=" + offsets.WebCore__ZZN7WebCoreL29allScriptExecutionContextsMapEvE8contexts.toString(16) + " contexts=" + contexts.toString(16) + " len4=" + read32(contexts - 4n).toString(16) + " v20=" + read64(contexts + 0x20n).toString(16)); } catch (e) { print("V27 fail " + String(e)); }           try { print("V27 jit_once=" + read64(offsets.JavaScriptCore__jitAllowList_once).toString(16) + " jit8=" + read64(offsets.JavaScriptCore__jitAllowList + 8n).toString(16)); } catch (e) { print("V27 fail2 " + String(e)); }           try {             const _rd = function (a) { try { return read64(a).toString(16); } catch (e) { return "x"; } };             let _s = "";             for (let o = -0x20; o <= 0x60; o += 8) { _s += ((o < 0) ? "-" : "+") + Math.abs(o).toString(16) + ":" + _rd(contexts + BigInt(o)) + " "; }             print("V29 dump " + _s);             const _w = function (a) { try { return read32(a).toString(16); } catch (e) { return "x"; } };             print("V29 w32 m4=" + _w(contexts - 4n) + " m8=" + _w(contexts - 8n) + " p8=" + _w(contexts + 8n) + " pc=" + _w(contexts + 0xcn) + " p10=" + _w(contexts + 0x10n));           } catch (e) { print("V29 fail " + String(e)); }
           let worker;
 
-                                        const _expv = offsets.WebCore__DedicatedWorkerGlobalScope_vtable & 0xffffffffffn; const _expv2 = (_expv + 0x2081000n) & 0xffffffffffn;           let _vt = 0n; try { _vt = read64(_expv); } catch (e) { _vt = 0n; }           print("V34 key=" + _expv.toString(16) + " key0=" + _vt.toString(16));           let _hits = 0, _where = "";           for (let _a = contexts - 0x200n; _a < contexts + 0x3000n; _a += 8n) {             let _v = 0n; try { _v = read64(_a); } catch (e) { continue; }             if ((((_v & 0xffffffffffn) === _expv) || ((_v & 0xffffffffffn) === _expv2))) { _hits++; if (_hits <= 8) _where += _a.toString(16) + " "; }           }           print("V34 hits=" + _hits + " at=" + _where);                     if (!worker) {
-            const _vt42 = offsets.WebCore__DedicatedWorkerGlobalScope_vtable.noPAC();
-            const _ok42 = function (v) { return v > 0x1000000000n && v < 0x800000000000n && (v & 7n) === 0n; };
-            if (_ok42(contexts)) {
-              for (let _o = -0x20000n; _o <= 0x20000n && !worker; _o += 8n) {
-                let _c = 0n;
-                try { _c = read64(contexts + _o); } catch (e) { continue; }
-                if (!_ok42(_c)) continue;
-                let _v = 0n;
-                try { _v = read64(_c).noPAC(); } catch (e) { continue; }
-                if (_v === _vt42) { worker = _c; print('V42 hit off=' + _o.toString()); }
-              }
-            }
-            if (!worker && contexts_length > 0n) {
-              for (let _i = 0n; _i < contexts_length && !worker; ++_i) {
-                const _p = contexts + _i * 0x30n;
-                let _k = 0n;
-                try { _k = read64(_p); } catch (e) { continue; }
-                if (!_k) continue;
-                let _c = 0n;
-                try { _c = read64(_p + 0x20n); } catch (e) { continue; }
-                if (_ok42(_c) && read64(_c).noPAC() === _vt42) { worker = _c; print('V42 vec idx=' + _i.toString()); }
-              }
-            }
-            if (worker) print('V42 worker=' + worker.hex());
-          }
+                                        const _expv = offsets.WebCore__DedicatedWorkerGlobalScope_vtable & 0xffffffffffn; const _expv2 = (_expv + 0x2081000n) & 0xffffffffffn;           let _vt = 0n; try { _vt = read64(_expv); } catch (e) { _vt = 0n; }           print("V34 key=" + _expv.toString(16) + " key0=" + _vt.toString(16));           let _hits = 0, _where = "";           for (let _a = contexts - 0x200n; _a < contexts + 0x3000n; _a += 8n) {             let _v = 0n; try { _v = read64(_a); } catch (e) { continue; }             if ((((_v & 0xffffffffffn) === _expv) || ((_v & 0xffffffffffn) === _expv2))) { _hits++; if (_hits <= 8) _where += _a.toString(16) + " "; }           }           print("V34 hits=" + _hits + " at=" + _where);
           let _probe = 0n;
-          try { _probe = read64(contexts + 0x20n); } catch (e) {}           let _pw = ""; for (let j = 0n; j < 0x40n; j += 8n) { let _q = 0n; try { _q = read64(_probe + j); } catch (e) { _q = 0n; } _pw += _q.toString(16) + " "; }           print("V34 e0=" + _probe.toString(16) + " w=" + _pw);                     const script = read64(worker + 0x150n);                                         try {                                           const _a = addrof(globalThis);                                           print("V35 gobj=" + _a.toString(16));                                           let _s = "";                                           for (let j = 0n; j < 0x200n; j += 8n) {                                             let _v = 0n; try { _v = read64(_a + j); } catch (e) { _v = 0n; }                                             _s += _v.toString(16) + " ";                                             if (_v > 0x100000000n && _v < 0x4000000000n) {                                               let _w = 0n; try { _w = read64(_v); } catch (e) { _w = 0n; }                                               if ((_w & 0xffffffffffn) === _expv) print("V35 MATCH off=" + j.toString(16) + " obj=" + _v.toString(16));                                             }                                           }                                           print("V35 cell " + _s);                                         } catch (e) { print("V35 fail " + String(e)); }
-          if (!worker) { const _E = (typeof TryAgainError !== "undefined") ? TryAgainError : Error; throw new _E("stage1 no DedicatedWorkerGlobalScope, len=" + contexts_length); }
+          try { _probe = read64(contexts + 0x20n); } catch (e) {}
+          let _pw = ""; for (let j = 0n; j < 0x40n; j += 8n) { let _q = 0n; try { _q = read64(_probe + j); } catch (e) { _q = 0n; } _pw += _q.toString(16) + " "; }
+          print("V34 e0=" + _probe.toString(16) + " w=" + _pw);
+          {
+            const _vt43 = offsets.WebCore__DedicatedWorkerGlobalScope_vtable.noPAC();
+            let _g = 0n;
+            try { _g = addrof(globalThis); } catch (e) { print("V43 addrof fail " + String(e)); }
+            print("V43 gobj=" + _g.toString(16));
+            let _scan = "";
+            for (let j = 0n; j < 0x300n && !worker; j += 8n) {
+              let _v = 0n;
+              try { _v = read64(_g + j); } catch (e) { continue; }
+              if (_v < 0x1000000000n || _v >= 0x800000000000n || (_v & 7n) !== 0n) continue;
+              let _w = 0n;
+              try { _w = read64(_v).noPAC(); } catch (e) { continue; }
+              if (_w === _vt43) { worker = _v; print("V43 worker=" + _v.hex() + " off=" + j.toString(16)); continue; }
+              let _s1 = 0n, _s2 = 0n;
+              try { _s1 = read64(_v + 0x150n); } catch (e) { _s1 = 0n; }
+              try { _s2 = read64(_v + 0x160n); } catch (e) { _s2 = 0n; }
+              _scan += j.toString(16) + ":" + _v.toString(16) + ":" + _s1.toString(16) + ":" + _s2.toString(16) + " ";
+            }
+            print("V43 scan " + _scan);
+            if (!worker) {
+              for (let j = 0n; j < 0x300n && !worker; j += 8n) {
+                let _v = 0n;
+                try { _v = read64(_g + j); } catch (e) { continue; }
+                if (_v < 0x1000000000n || _v >= 0x800000000000n || (_v & 7n) !== 0n) continue;
+                let _s1 = 0n, _s2 = 0n;
+                try { _s1 = read64(_v + 0x150n); } catch (e) { continue; }
+                try { _s2 = read64(_v + 0x160n); } catch (e) { continue; }
+                if (_s1 > 0x1000000000n && _s1 < 0x800000000000n && (_s1 & 7n) === 0n && _s2 > 0x1000000000n && _s2 < 0x800000000000n && (_s2 & 7n) === 0n) { worker = _v; print("V43 FALLBACK off=" + j.toString(16) + " obj=" + _v.toString(16)); }
+              }
+            }
+          }
+          if (!worker) { const _E = (typeof TryAgainError !== "undefined") ? TryAgainError : Error; throw new _E("stage1 no DedicatedWorkerGlobalScope"); }
+          const script = read64(worker + 0x150n);
           const workerOrWorkletThread = read64(worker + 0x160n);
+          print("V43 script=" + script.toString(16) + " wowl=" + workerOrWorkletThread.toString(16));
           const Strong_globalScopeWrapper = read64(script + 0x20n);
           const globalScopeWrapper = read64(Strong_globalScopeWrapper);
           const worker_global_butterfly = read64(globalScopeWrapper + 8n);
