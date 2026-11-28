@@ -1,0 +1,6 @@
+1795879242223 [861ms]   scan done steps=8194 jsc=0x0
+1795879242233 [872ms]   brute done hit=none
+1795879242243 [882ms]   resolver failed jsc=0x0
+1795879242253 [892ms]   pc[0] reading 0x1405bb4e52
+1795879242263 [902ms]   pc[0]: skipped (unmapped, see jsc above)
+1795879242273 [912ms]   scan 0 0x1405bb4000

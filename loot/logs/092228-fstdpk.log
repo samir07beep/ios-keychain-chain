@@ -1,0 +1,26 @@
+1795879093220 [877ms]   pthread_create: 0x1405bb4e52
+1795879093232 [890ms]   pthread_create_offset: 0x6988
+1795879093243 [900ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795879093253 [911ms]   jsc_off: 0xfaafcc
+1795879093264 [922ms]   jsc_le: 0x1feb50000
+1795879093274 [932ms]   brute done hit=none
+1795879093282 [942ms]   brute failed: no model matches linkedit 0x1feb50000
+1795879093293 [950ms]   pc[0] reading 0x1405bb4e52
+1795879093574 [3ms]     inside stage1_rce from worker
+1795879093586 [14ms]    attempt 1/6
+1795879093599 [26ms]    try aar/w
+1795879093689 [117ms]   success with 3 unit tries
+1795879093702 [129ms]   inside stage1_prim
+1795879093714 [142ms]   after setting up prims
+1795879093726 [154ms]   after gc disable
+1795879093736 [167ms]   jsc_base now: 0x198081000
+1795879093749 [178ms]   ios_version: 18,6
+1795879093761 [190ms]   pthread_create_got: 0x199bed007
+1795879093778 [206ms]   pthread_create: 0x1405bb4e52
+1795879093790 [218ms]   pthread_create_offset: 0x6988
+1795879093803 [230ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795879093815 [243ms]   jsc_off: 0xfaafcc
+1795879093828 [256ms]   jsc_le: 0x1feb50000
+1795879093841 [270ms]   brute done hit=none
+1795879093853 [281ms]   brute failed: no model matches linkedit 0x1feb50000
+1795879093864 [292ms]   pc[0] reading 0x1405bb4e52

@@ -768,3 +768,192 @@
 1795878778809 [453ms]   pthread_create_offset: 0x6988
 1795878778821 [464ms]   pc: 0x1405bb4e52 got: 0x199bed007
 1795878778831 [476ms]   jsc_off: 0xfaafcc
+1795879090025 [3ms]     inside stage1_rce from worker
+1795879090037 [16ms]    attempt 1/6
+1795879090047 [28ms]    try aar/w
+1795879090166 [146ms]   success with 4 unit tries
+1795879090178 [158ms]   inside stage1_prim
+1795879090189 [168ms]   after setting up prims
+1795879090200 [179ms]   after gc disable
+1795879090223 [203ms]   jsc_base now: 0x198081000
+1795879090234 [214ms]   ios_version: 18,6
+1795879090245 [225ms]   pthread_create_got: 0x199bed007
+1795879090256 [235ms]   pthread_create: 0x1405bb4e52
+1795879090267 [246ms]   pthread_create_offset: 0x6988
+1795879090278 [258ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795879090288 [268ms]   jsc_off: 0xfaafcc
+1795879090299 [279ms]   jsc_le: 0x1feb50000
+1795879090310 [290ms]   brute done hit=none
+1795879090320 [300ms]   brute failed: no model matches linkedit 0x1feb50000
+1795879090331 [311ms]   pc[0] reading 0x1405bb4e52
+1795879090643 [2ms]     inside stage1_rce from worker
+1795879090670 [32ms]    attempt 1/6
+1795879090685 [46ms]    try aar/w
+1795879092345 [3ms]     inside stage1_rce from worker
+1795879092356 [14ms]    attempt 1/6
+1795879092366 [25ms]    try aar/w
+1795879092910 [566ms]   failed _make_rw ... retry
+1795879092922 [580ms]   attempt 1 failed
+1795879092933 [590ms]   attempt 2/6
+1795879092944 [601ms]   try aar/w
+1795879093148 [804ms]   success with 11 unit tries
+1795879093160 [818ms]   inside stage1_prim
+1795879093169 [827ms]   after setting up prims
+1795879093180 [837ms]   after gc disable
+1795879093190 [849ms]   jsc_base now: 0x198081000
+1795879093198 [858ms]   ios_version: 18,6
+1795879093209 [866ms]   pthread_create_got: 0x199bed007
+1795879098416 [2ms]     inside stage1_rce from worker
+1795879098428 [14ms]    attempt 1/6
+1795879098444 [28ms]    try aar/w
+1795879099171 [3ms]     inside stage1_rce from worker
+1795879099182 [14ms]    attempt 1/6
+1795879099196 [28ms]    try aar/w
+1795879104134 [3ms]     inside stage1_rce from worker
+1795879104145 [13ms]    attempt 1/6
+1795879104155 [25ms]    try aar/w
+1795879104680 [549ms]   failed _make_rw ... retry
+1795879104691 [559ms]   attempt 1 failed
+1795879104702 [570ms]   attempt 2/6
+1795879104712 [581ms]   try aar/w
+1795879104876 [744ms]   success with 7 unit tries
+1795879104887 [757ms]   inside stage1_prim
+1795879104897 [766ms]   after setting up prims
+1795879104907 [776ms]   after gc disable
+1795879104918 [787ms]   jsc_base now: 0x198081000
+1795879104926 [797ms]   ios_version: 18,6
+1795879104937 [805ms]   pthread_create_got: 0x199bed007
+1795879104948 [817ms]   pthread_create: 0x1405bb4e52
+1795879104957 [826ms]   pthread_create_offset: 0x6988
+1795879104967 [836ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795879104978 [846ms]   jsc_off: 0xfaafcc
+1795879104988 [857ms]   jsc_le: 0x1feb50000
+1795879104996 [867ms]   brute done hit=none
+1795879105004 [875ms]   brute failed: no model matches linkedit 0x1feb50000
+1795879105014 [883ms]   pc[0] reading 0x1405bb4e52
+1795879105539 [3ms]     inside stage1_rce from worker
+1795879105550 [14ms]    attempt 1/6
+1795879105562 [25ms]    try aar/w
+1795879105958 [423ms]   success with 20 unit tries
+1795879105970 [435ms]   inside stage1_prim
+1795879105981 [446ms]   after setting up prims
+1795879105991 [456ms]   after gc disable
+1795879106002 [467ms]   jsc_base now: 0x198081000
+1795879106012 [478ms]   ios_version: 18,6
+1795879106022 [487ms]   pthread_create_got: 0x199bed007
+1795879106032 [497ms]   pthread_create: 0x1405bb4e52
+1795879106040 [507ms]   pthread_create_offset: 0x6988
+1795879106050 [515ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795879106061 [526ms]   jsc_off: 0xfaafcc
+1795879106071 [537ms]   jsc_le: 0x1feb50000
+1795879106081 [546ms]   brute done hit=none
+1795879106090 [555ms]   brute failed: no model matches linkedit 0x1feb50000
+1795879106099 [564ms]   pc[0] reading 0x1405bb4e52
+1795879239814 [3ms]     inside stage1_rce from worker
+1795879239824 [13ms]    attempt 1/6
+1795879239835 [25ms]    try aar/w
+1795879240174 [363ms]   success with 16 unit tries
+1795879240185 [375ms]   inside stage1_prim
+1795879240195 [385ms]   after setting up prims
+1795879240204 [396ms]   after gc disable
+1795879240215 [404ms]   jsc_base now: 0x198081000
+1795879240226 [416ms]   ios_version: 18,6
+1795879240236 [426ms]   pthread_create_got: 0x199bed007
+1795879240247 [436ms]   pthread_create: 0x1405bb4e52
+1795879240257 [447ms]   pthread_create_offset: 0x6988
+1795879240267 [457ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795879240277 [467ms]   jsc_off: 0xfaafcc
+1795879240302 [492ms]   scan 1024 0x199824000
+1795879240329 [519ms]   scan 2048 0x19a024000
+1795879240412 [601ms]   scan 3072 0x19a824000
+1795879240491 [680ms]   scan 4096 0x19b024000
+1795879240539 [729ms]   scan 5120 0x19b824000
+1795879240591 [781ms]   scan 6144 0x19c024000
+1795879241365 [3ms]     inside stage1_rce from worker
+1795879241376 [14ms]    attempt 1/6
+1795879241389 [26ms]    try aar/w
+1795879241903 [541ms]   failed _make_rw ... retry
+1795879241916 [553ms]   attempt 1 failed
+1795879241927 [564ms]   attempt 2/6
+1795879241938 [576ms]   try aar/w
+1795879242019 [657ms]   success with 3 unit tries
+1795879242030 [669ms]   inside stage1_prim
+1795879242040 [679ms]   after setting up prims
+1795879242051 [689ms]   after gc disable
+1795879242062 [700ms]   jsc_base now: 0x198081000
+1795879242070 [711ms]   ios_version: 18,6
+1795879242081 [720ms]   pthread_create_got: 0x199bed007
+1795879242091 [730ms]   pthread_create: 0x1405bb4e52
+1795879242099 [739ms]   pthread_create_offset: 0x6988
+1795879242109 [748ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795879242119 [757ms]   jsc_off: 0xfaafcc
+1795879242131 [770ms]   scan 1024 0x199824000
+1795879242142 [781ms]   scan 2048 0x19a024000
+1795879242153 [792ms]   scan 3072 0x19a824000
+1795879242165 [803ms]   scan 4096 0x19b024000
+1795879242177 [816ms]   scan 5120 0x19b824000
+1795879242189 [827ms]   scan 6144 0x19c024000
+1795879242200 [839ms]   scan 7168 0x19c824000
+1795879242212 [850ms]   scan 8192 0x19d024000
+1795879249055 [3ms]     inside stage1_rce from worker
+1795879249066 [13ms]    attempt 1/6
+1795879249077 [24ms]    try aar/w
+1795879249572 [519ms]   success with 26 unit tries
+1795879249584 [532ms]   inside stage1_prim
+1795879249596 [542ms]   after setting up prims
+1795879249606 [553ms]   after gc disable
+1795879249617 [565ms]   jsc_base now: 0x198081000
+1795879249626 [574ms]   ios_version: 18,6
+1795879249636 [584ms]   pthread_create_got: 0x199bed007
+1795879249646 [594ms]   pthread_create: 0x1405bb4e52
+1795879249653 [603ms]   pthread_create_offset: 0x6988
+1795879249663 [611ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795879249673 [621ms]   jsc_off: 0xfaafcc
+1795879249686 [633ms]   scan 1024 0x199824000
+1795879249697 [644ms]   scan 2048 0x19a024000
+1795879249708 [656ms]   scan 3072 0x19a824000
+1795879249721 [668ms]   scan 4096 0x19b024000
+1795879249736 [683ms]   scan 5120 0x19b824000
+1795879249748 [696ms]   scan 6144 0x19c024000
+1795879249760 [708ms]   scan 7168 0x19c824000
+1795879249772 [720ms]   scan 8192 0x19d024000
+1795879249782 [730ms]   scan done steps=8194 jsc=0x0
+1795879249793 [740ms]   brute done hit=none
+1795879249807 [753ms]   resolver failed jsc=0x0
+1795879249817 [764ms]   pc[0] reading 0x1405bb4e52
+1795879249826 [774ms]   pc[0]: skipped (unmapped, see jsc above)
+1795879249836 [784ms]   scan 0 0x1405bb4000
+1795879250389 [3ms]     inside stage1_rce from worker
+1795879250400 [14ms]    attempt 1/6
+1795879250419 [28ms]    try aar/w
+1795879257598 [2ms]     inside stage1_rce from worker
+1795879257609 [13ms]    attempt 1/6
+1795879257620 [25ms]    try aar/w
+1795879258340 [3ms]     inside stage1_rce from worker
+1795879258354 [16ms]    attempt 1/6
+1795879258365 [27ms]    try aar/w
+1795879258515 [177ms]   success with 6 unit tries
+1795879258529 [191ms]   inside stage1_prim
+1795879258541 [203ms]   after setting up prims
+1795879258553 [215ms]   after gc disable
+1795879258565 [227ms]   jsc_base now: 0x198081000
+1795879258575 [237ms]   ios_version: 18,6
+1795879258586 [248ms]   pthread_create_got: 0x199bed007
+1795879258599 [260ms]   pthread_create: 0x1405bb4e52
+1795879258611 [272ms]   pthread_create_offset: 0x6988
+1795879258622 [283ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795879258632 [294ms]   jsc_off: 0xfaafcc
+1795879258644 [306ms]   scan 1024 0x199824000
+1795879258655 [317ms]   scan 2048 0x19a024000
+1795879258667 [329ms]   scan 3072 0x19a824000
+1795879258679 [341ms]   scan 4096 0x19b024000
+1795879258691 [353ms]   scan 5120 0x19b824000
+1795879258703 [365ms]   scan 6144 0x19c024000
+1795879258715 [377ms]   scan 7168 0x19c824000
+1795879258727 [389ms]   scan 8192 0x19d024000
+1795879258738 [399ms]   scan done steps=8194 jsc=0x0
+1795879258749 [410ms]   brute done hit=none
+1795879258760 [421ms]   resolver failed jsc=0x0
+1795879258771 [432ms]   pc[0] reading 0x1405bb4e52
+1795879258781 [443ms]   pc[0]: skipped (unmapped, see jsc above)
+1795879258792 [453ms]   scan 0 0x1405bb4000
