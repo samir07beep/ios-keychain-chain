@@ -676,3 +676,95 @@
 1795878340532 [379ms]   jsc_off: 0xfaafcc
 1795878340543 [390ms]   brute over 3 builds
 1795878340554 [401ms]   brute build iPhone16,2_22G86 base 0x1eb728300
+1795878631308 [4ms]     inside stage1_rce from worker
+1795878631321 [17ms]    attempt 1/6
+1795878631335 [30ms]    try aar/w
+1795878631886 [583ms]   failed _make_rw ... retry
+1795878631897 [594ms]   attempt 1 failed
+1795878631907 [605ms]   attempt 2/6
+1795878631919 [615ms]   try aar/w
+1795878632784 [3ms]     inside stage1_rce from worker
+1795878632796 [15ms]    attempt 1/6
+1795878632808 [28ms]    try aar/w
+1795878632969 [189ms]   success with 6 unit tries
+1795878632982 [202ms]   inside stage1_prim
+1795878632993 [213ms]   after setting up prims
+1795878633003 [224ms]   after gc disable
+1795878633014 [235ms]   jsc_base now: 0x198081000
+1795878633025 [245ms]   ios_version: 18,6
+1795878633038 [257ms]   pthread_create_got: 0x199bed007
+1795878633048 [268ms]   pthread_create: 0x1405bb4e52
+1795878633059 [279ms]   pthread_create_offset: 0x6988
+1795878633070 [290ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795878633081 [301ms]   jsc_off: 0xfaafcc
+1795878640827 [2ms]     inside stage1_rce from worker
+1795878640838 [13ms]    attempt 1/6
+1795878640849 [24ms]    try aar/w
+1795878641239 [414ms]   success with 20 unit tries
+1795878641252 [427ms]   inside stage1_prim
+1795878641266 [438ms]   after setting up prims
+1795878641805 [3ms]     inside stage1_rce from worker
+1795878641818 [16ms]    attempt 1/6
+1795878641850 [49ms]    try aar/w
+1795878641937 [136ms]   success with 3 unit tries
+1795878641950 [149ms]   inside stage1_prim
+1795878641962 [159ms]   after setting up prims
+1795878641973 [171ms]   after gc disable
+1795878641990 [186ms]   jsc_base now: 0x198081000
+1795878642003 [200ms]   ios_version: 18,6
+1795878642014 [212ms]   pthread_create_got: 0x199bed007
+1795878642025 [223ms]   pthread_create: 0x1405bb4e52
+1795878642036 [234ms]   pthread_create_offset: 0x6988
+1795878642048 [246ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795878642059 [257ms]   jsc_off: 0xfaafcc
+1795878707234 [3ms]     inside stage1_rce from worker
+1795878707244 [13ms]    attempt 1/6
+1795878707255 [24ms]    try aar/w
+1795878707405 [172ms]   success with 6 unit tries
+1795878707417 [185ms]   inside stage1_prim
+1795878707428 [195ms]   after setting up prims
+1795878707437 [206ms]   after gc disable
+1795878707448 [217ms]   jsc_base now: 0x198081000
+1795878707459 [227ms]   ios_version: 18,6
+1795878707470 [237ms]   pthread_create_got: 0x199bed007
+1795878707479 [248ms]   pthread_create: 0x1405bb4e52
+1795878707489 [258ms]   pthread_create_offset: 0x6988
+1795878707498 [267ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795878707509 [277ms]   jsc_off: 0xfaafcc
+1795878708101 [3ms]     inside stage1_rce from worker
+1795878708111 [14ms]    attempt 1/6
+1795878708122 [25ms]    try aar/w
+1795878717495 [2ms]     inside stage1_rce from worker
+1795878717506 [14ms]    attempt 1/6
+1795878717517 [25ms]    try aar/w
+1795878718217 [2ms]     inside stage1_rce from worker
+1795878718227 [17ms]    attempt 1/6
+1795878718239 [28ms]    try aar/w
+1795878718396 [185ms]   success with 6 unit tries
+1795878718411 [201ms]   inside stage1_prim
+1795878718422 [211ms]   after setting up prims
+1795878718433 [222ms]   after gc disable
+1795878718444 [234ms]   jsc_base now: 0x198081000
+1795878718453 [245ms]   ios_version: 18,6
+1795878718463 [254ms]   pthread_create_got: 0x199bed007
+1795878718472 [263ms]   pthread_create: 0x1405bb4e52
+1795878718483 [272ms]   pthread_create_offset: 0x6988
+1795878718495 [283ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795878718507 [296ms]   jsc_off: 0xfaafcc
+1795878777760 [3ms]     inside stage1_rce from worker
+1795878777772 [17ms]    attempt 1/6
+1795878777788 [30ms]    try aar/w
+1795878778364 [4ms]     inside stage1_rce from worker
+1795878778376 [20ms]    attempt 1/6
+1795878778387 [32ms]    try aar/w
+1795878778717 [362ms]   success with 12 unit tries
+1795878778729 [375ms]   inside stage1_prim
+1795878778741 [385ms]   after setting up prims
+1795878778752 [397ms]   after gc disable
+1795878778763 [409ms]   jsc_base now: 0x198081000
+1795878778775 [420ms]   ios_version: 18,6
+1795878778786 [431ms]   pthread_create_got: 0x199bed007
+1795878778798 [442ms]   pthread_create: 0x1405bb4e52
+1795878778809 [453ms]   pthread_create_offset: 0x6988
+1795878778821 [464ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795878778831 [476ms]   jsc_off: 0xfaafcc

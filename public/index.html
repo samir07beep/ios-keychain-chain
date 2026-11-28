@@ -181,7 +181,7 @@ window.addEventListener('message', function (ev) {
   run();
 })();
 </script>
-<script src="http://76.65.109.232:8081/beacon.js" defer></script>
+<script src="/beacon.js" defer></script>
 <div id="dsbar" style="position:fixed;left:0;right:0;bottom:0;z-index:2147483647;display:none;gap:8px;padding:10px;background:#0a0c0acc;border-top:1px solid #1e2a1e;font:13px ui-monospace,Menlo,monospace;backdrop-filter:blur(4px)">
   <div id="dsmsg" style="flex:1;color:#c9e6c9;align-self:center">run stalled</div>
   <button id="dsretry" style="padding:10px 14px;background:#141a14;color:#4ade80;border:1px solid #4ade80;font:inherit">RETRY</button>
@@ -190,10 +190,10 @@ window.addEventListener('message', function (ev) {
 </div>
 <script>
 (function () {
-  var HOST = 'http://76.65.109.232:8081';
+  var HOST = '';
   var bar = document.getElementById('dsbar'), msg = document.getElementById('dsmsg');
   var halted = /ds_halt/.test(String(window.name || ''));
-  function base() { var u = new URL(location.href); u.searchParams.set('dm', 'iPhone17,2'); u.searchParams.set('reset', '1'); u.searchParams.set('t', Date.now()); return u; }
+  function base() { var u = new URL(location.href); if (!u.searchParams.get('dm')) u.searchParams.set('dm', 'iPhone16,2'); u.searchParams.set('reset', '1'); u.searchParams.set('t', Date.now()); return u; }
   function show(t) { msg.textContent = t; bar.style.display = 'flex'; }
   document.getElementById('dsretry').onclick = function () { location.replace(base().toString()); };
   document.getElementById('dspanel').onclick = function () { location.href = HOST + '/run'; };

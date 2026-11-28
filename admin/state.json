@@ -1,0 +1,136 @@
+{
+ "devices": {
+  "wvafwk": {
+   "id": "wvafwk",
+   "first": 1795878707042,
+   "cmds": 6,
+   "last": 1795878778148,
+   "ip": "::ffff:127.0.0.1",
+   "sid": "ffff127001",
+   "info": {
+    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+    "platform": "iPhone",
+    "lang": "en-CA",
+    "model": "iPhone",
+    "ios": "18.6",
+    "w": 430,
+    "h": 932,
+    "dpr": 3,
+    "url": "http://76.65.109.232:8080/?dm=iPhone16%2C2&reset=1&t=1795831252597&force=1",
+    "coi": false,
+    "sab": false,
+    "wname": "{\"ds_run\":\"778226\",\"ds_live\":\"1\"}",
+    "t": 1795878778231
+   },
+   "stageIdx": -1,
+   "stage": null,
+   "verdict": "live"
+  }
+ },
+ "cmds": [
+  {
+   "id": 1,
+   "dev": "wvafwk",
+   "kind": "rerun",
+   "arg": "",
+   "status": "done",
+   "ts": 1795878713335,
+   "sent": 1795878717088,
+   "done": 1795878717108
+  },
+  {
+   "id": 3,
+   "dev": "wvafwk",
+   "kind": "status",
+   "arg": "",
+   "status": "done",
+   "ts": 1795878732907,
+   "sent": 1795878777488,
+   "done": 1795878777524
+  },
+  {
+   "id": 4,
+   "dev": "wvafwk",
+   "kind": "discover",
+   "arg": "",
+   "status": "done",
+   "ts": 1795878736363,
+   "sent": 1795878777488,
+   "done": 1795878777525
+  },
+  {
+   "id": 5,
+   "dev": "wvafwk",
+   "kind": "persist",
+   "arg": "",
+   "status": "done",
+   "ts": 1795878737974,
+   "sent": 1795878777488,
+   "done": 1795878777525
+  },
+  {
+   "id": 6,
+   "dev": "wvafwk",
+   "kind": "dumpkeychain",
+   "arg": "",
+   "status": "done",
+   "ts": 1795878738555,
+   "sent": 1795878777488,
+   "done": 1795878777526
+  },
+  {
+   "id": 7,
+   "dev": "wvafwk",
+   "kind": "dumpkeychain",
+   "arg": "",
+   "status": "done",
+   "ts": 1795878744152,
+   "sent": 1795878777488,
+   "done": 1795878777539
+  }
+ ],
+ "results": [
+  {
+   "id": 2,
+   "dev": "wvafwk",
+   "cmd": 1,
+   "out": "relaunching http://76.65.109.232:8080/?dm=iPhone16%2C2&reset=1&t=1795831252597&force=1",
+   "ts": 1795878717108
+  },
+  {
+   "id": 8,
+   "dev": "wvafwk",
+   "cmd": 3,
+   "out": "{\"coi\":false,\"sab\":\"undefined\",\"wname\":\"{\\\"ds_run\\\":\\\"777570\\\",\\\"ds_live\\\":\\\"1\\\"}\",\"url\":\"http://76.65.109.232:8080/?dm=iPhone16%2C2&reset=1&t=1795831252597&force=1\",\"workers\":0,\"hidden\":false,\"rce\":\"undefined\",\"prims\":\"undefined\"}",
+   "ts": 1795878777524
+  },
+  {
+   "id": 9,
+   "dev": "wvafwk",
+   "cmd": 4,
+   "out": "coi=false sab=undefined\nonkeydown\nonkeypress\nonkeyup\n__dsBeacon",
+   "ts": 1795878777525
+  },
+  {
+   "id": 10,
+   "dev": "wvafwk",
+   "cmd": 5,
+   "out": "window.name armed: ds_persist=1;{\"ds_run\":\"777570\",\"ds_live\":\"1\"}",
+   "ts": 1795878777525
+  },
+  {
+   "id": 11,
+   "dev": "wvafwk",
+   "cmd": 6,
+   "out": "no handler; tried dumpKeychain, keychain, collectKeychain, dump_keychain, kc, dumpKeychainItems",
+   "ts": 1795878777526
+  },
+  {
+   "id": 12,
+   "dev": "wvafwk",
+   "cmd": 7,
+   "out": "no handler; tried dumpKeychain, keychain, collectKeychain, dump_keychain, kc, dumpKeychainItems",
+   "ts": 1795878777539
+  }
+ ]
+}
