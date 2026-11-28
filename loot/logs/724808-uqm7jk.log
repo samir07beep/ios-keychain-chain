@@ -1,0 +1,8 @@
+1795882725957 [787ms]   v70: magic 0x193f64000 id=/System/Library/PrivateFrameworks/TextInput.framework/TextInput
+1795882725967 [798ms]   v70: magic 0x1937fc000 id=/System/Library/Frameworks/Intents.framework/Intents
+1795882725985 [816ms]   v70: sweep magics=36
+1795882725998 [828ms]   RESOLVE FAIL pc=0x0 ios=18.6
+1795882726008 [839ms]   attempt 1 threw: Error: device unresolved
+1795882726019 [849ms]   attempt 1 failed
+1795882726029 [860ms]   attempt 2/6
+1795882726040 [871ms]   try aar/w
