@@ -1,0 +1,4 @@
+table entry replaced with upstream 17,2/22G86 (105 keys)
+slide derivation inserted before write loop
+alignment gate not present
+no commented jit writes found (already live)

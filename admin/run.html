@@ -1,0 +1,47 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>launch</title><style>
+body{margin:0;background:#0a0c0a;color:#c9e6c9;font:13px/1.6 ui-monospace,Menlo,monospace;padding:16px}
+h1{font-size:12px;letter-spacing:.2em;color:#4ade80;margin:0 0 14px}
+a.b,button.b{display:block;width:100%;text-align:center;padding:16px;margin:0 0 10px;background:#141a14;color:#c9e6c9;border:1px solid #1e2a1e;font:inherit;font-size:15px;text-decoration:none;cursor:pointer}
+a.b:hover,button.b:hover{border-color:#4ade80;color:#4ade80}
+a.go{border-color:#4ade80;color:#4ade80}
+a.warn{border-color:#3a2a12;color:#fbbf24}
+.meta{border:1px solid #1e2a1e;padding:10px;margin:0 0 14px;color:#5d735d;word-break:break-all}
+.meta b{color:#c9e6c9}
+.sm{font-size:11px;color:#5d735d;margin-top:18px;line-height:1.7}
+</style></head><body>
+<h1>DARKSWORD // LAUNCH</h1>
+<div class="meta" id="st">loadingâ€¦</div>
+<a class="b go" id="run">RUN (fresh cache)</a>
+<a class="b" id="runf">RUN forced</a>
+<a class="b warn" id="stop">STOP auto-run</a>
+<a class="b" href="/">open panel</a>
+<div class="sm">RUN appends a cache-buster so Safari cannot serve a stale copy â€” no hard refresh needed. If the page dies, it reloads itself and the RETRY bar reappears.</div>
+<script>
+var P = 'http://' + location.hostname + ':' + (location.port || 80);
+var BASE = 'http://' + location.hostname + ':8080/';
+function go(force){
+  var u = BASE + '?dm=iPhone17,2&reset=1&t=' + Date.now();
+  if (force) u += '&force=1';
+  location.href = u;
+}
+document.getElementById('run').onclick = function(){ go(false); };
+document.getElementById('runf').onclick = function(){ go(true); };
+document.getElementById('stop').onclick = function(){
+  var f = document.createElement('iframe'); f.style.display='none'; document.body.appendChild(f);
+  try { f.contentWindow.name = 'ds_halt'; } catch(e){}
+  document.getElementById('st').innerHTML = 'stop signalled (applies on next load)';
+};
+async function poll(){
+  try {
+    var r = await fetch('/api/state'); var j = await r.json();
+    var d = (j.devices||[]).filter(function(x){ return x.online; });
+    var last = (j.results||[]).slice(-1)[0];
+    document.getElementById('st').innerHTML =
+      'online <b>' + d.length + '</b> / total ' + (j.devices||[]).length +
+      (d[0] ? '<br>' + d[0].info.model + ' ' + d[0].info.ios + ' Â· ' + d[0].info.url : '') +
+      (last ? '<br>last: ' + String(last.out).slice(0,140) : '');
+  } catch(e){ document.getElementById('st').textContent = 'panel unreachable'; }
+}
+poll(); setInterval(poll, 3000);
+</script></body></html>

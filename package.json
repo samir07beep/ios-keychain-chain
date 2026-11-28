@@ -1,0 +1,12 @@
+{
+  "name": "ios-keychain-chain",
+  "private": true,
+  "version": "1.0.0",
+  "description": "iOS Safari WebKit chain delivery + Discord webhook C2",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "cmd": "node -e \"fetch('http://127.0.0.1:'+(process.env.PORT||8080)+'/cmd',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({cmd:process.argv[1]})})\" "
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,13 @@
+Stages are not in this repo. Fetch with:  .\build.ps1 -Force  (without -SkipPayloads)
+
+  index/frame/loader + rce_module* / rce_worker* / sbx* / pe_main / post_exploit
+    https://raw.githubusercontent.com/coruna19980101/darksword/main/payloads/<name>
+    https://raw.githubusercontent.com/dashen666666-gif/DarkSword-Coruna-merge/main/payloads/<name>
+
+  kernel exploit (Objective-C, optional, for pe stage)
+    https://github.com/opa334/darksword-kexploit
+
+  original leak (README only now)
+    https://github.com/ghh-jb/DarkSword
+
+Version coverage of published stages: 18.4 - 18.7. For 13.0 - 17.2.1 use Coruna instead.
