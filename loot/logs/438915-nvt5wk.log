@@ -1,0 +1,12 @@
+1795877439822 [889ms]   success with 14 unit tries
+1795877439834 [901ms]   inside stage1_prim
+1795877439844 [912ms]   after setting up prims
+1795877439854 [922ms]   after gc disable
+1795877439864 [933ms]   jsc_base now: 0x198081000
+1795877439876 [943ms]   ios_version: 18,6
+1795877439886 [954ms]   pthread_create_got: 0x199bed007
+1795877439898 [965ms]   pthread_create: 0x1405bb4e52
+1795877439908 [976ms]   pthread_create_offset: 0x6988
+1795877439920 [988ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795877439932 [999ms]   jsc_off: 0xfaafcc
+1795877439943 [1010ms]  brute over 3 builds

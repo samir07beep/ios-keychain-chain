@@ -595,3 +595,52 @@
 1795876927788 [651ms]   V43 gobj=0
 1795876927799 [662ms]   V43 scan 
 1795876927810 [673ms]   failed _make_rw ... retry
+1795877438014 [3ms]     inside stage1_rce from worker
+1795877438027 [17ms]    attempt 1/6
+1795877438038 [29ms]    try aar/w
+1795877438935 [3ms]     inside stage1_rce from worker
+1795877438948 [15ms]    attempt 1/6
+1795877438960 [26ms]    try aar/w
+1795877439534 [602ms]   failed _make_rw ... retry
+1795877439546 [613ms]   attempt 1 failed
+1795877439555 [623ms]   attempt 2/6
+1795877439566 [634ms]   try aar/w
+1795877537272 [4ms]     inside stage1_rce from worker
+1795877537284 [19ms]    attempt 1/6
+1795877537296 [30ms]    try aar/w
+1795877537858 [5ms]     inside stage1_rce from worker
+1795877537873 [18ms]    attempt 1/6
+1795877537888 [35ms]    try aar/w
+1795877785568 [4ms]     inside stage1_rce from worker
+1795877785579 [16ms]    attempt 1/6
+1795877785590 [27ms]    try aar/w
+1795877785869 [302ms]   success with 13 unit tries
+1795877785881 [319ms]   inside stage1_prim
+1795877785892 [329ms]   after setting up prims
+1795877785903 [340ms]   after gc disable
+1795877785924 [360ms]   jsc_base now: 0x198081000
+1795877785934 [371ms]   ios_version: 18,6
+1795877785945 [382ms]   pthread_create_got: 0x199bed007
+1795877785957 [393ms]   pthread_create: 0x1405bb4e52
+1795877785967 [404ms]   pthread_create_offset: 0x6988
+1795877785979 [415ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795877785987 [426ms]   jsc_off: 0xfaafcc
+1795877785999 [435ms]   brute over 3 builds
+1795877786641 [3ms]     inside stage1_rce from worker
+1795877786653 [14ms]    attempt 1/6
+1795877786664 [25ms]    try aar/w
+1795878021439 [2ms]     inside stage1_rce from worker
+1795878021448 [14ms]    attempt 1/6
+1795878021459 [23ms]    try aar/w
+1795878021790 [354ms]   success with 15 unit tries
+1795878021802 [366ms]   inside stage1_prim
+1795878021813 [376ms]   after setting up prims
+1795878021824 [387ms]   after gc disable
+1795878021847 [411ms]   jsc_base now: 0x198081000
+1795878021857 [421ms]   ios_version: 18,6
+1795878021866 [431ms]   pthread_create_got: 0x199bed007
+1795878021877 [441ms]   pthread_create: 0x1405bb4e52
+1795878021886 [451ms]   pthread_create_offset: 0x6988
+1795878021895 [461ms]   pc: 0x1405bb4e52 got: 0x199bed007
+1795878021906 [469ms]   jsc_off: 0xfaafcc
+1795878021917 [481ms]   brute over 3 builds
