@@ -3002,3 +3002,245 @@
 1795882764604 [759ms]   attempt 1 failed
 1795882764614 [769ms]   attempt 2/6
 1795882764625 [780ms]   try aar/w
+1795882973387 [3ms]     inside stage1_rce from worker
+1795882973400 [15ms]    attempt 1/6
+1795882973412 [28ms]    try aar/w
+1795882974607 [3ms]     inside stage1_rce from worker
+1795882974619 [20ms]    attempt 1/6
+1795882974630 [32ms]    try aar/w
+1795882974839 [242ms]   success with 10 unit tries
+1795882974852 [255ms]   inside stage1_prim
+1795882974863 [265ms]   after setting up prims
+1795882974874 [276ms]   after gc disable
+1795882974885 [287ms]   v64: fn=0x10e3c1b60
+1795882974897 [300ms]   v64: fn+10 ERR
+1795882974908 [310ms]   v64: fn+18 ERR
+1795882974919 [321ms]   v64: fn+20 ERR
+1795882974933 [336ms]   v64: fallback base=0x198081000 id=
+1795882974944 [346ms]   jsc_base now: 0x198081000
+1795882974956 [358ms]   ios_version: 18,6
+1795882974968 [369ms]   v71: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795882975005 [408ms]   v71: hdr sweep 8191 0x190080000
+1795882975036 [439ms]   v71: hdr sweep 16383 0x188080000
+1795882975072 [474ms]   v71: hdr sweep 24575 0x180080000
+1795882975084 [486ms]   v71: cache hdr 0x180000000 step 24607
+1795882975095 [497ms]   v71: list kind=text off=0x17d48 count=3012
+1795882975106 [508ms]   v71: img 0 /usr/lib/libobjc.A.dylib
+1795882975117 [519ms]   v71: img 1 /usr/lib/system/libsystem_trace.dylib
+1795882975130 [531ms]   v71: img 2 /usr/lib/system/libxpc.dylib
+1795882975141 [543ms]   v71: img 3 /usr/lib/system/libsystem_blocks.dylib
+1795882975152 [554ms]   v71: img 4 /usr/lib/system/libsystem_c.dylib
+1795882975165 [568ms]   v71: jsc unslid 0x198081000
+1795882975234 [637ms]   v71: slideList 0x0 align=0
+1795882975246 [648ms]   v71: list done jsc=yes pth=no
+1795882975267 [670ms]   v71: sweep magics=36
+1795882975402 [804ms]   RESOLVE FAIL pc=0x0 ios=18.6
+1795882975412 [815ms]   attempt 1 threw: Error: device unresolved
+1795882975423 [826ms]   attempt 1 failed
+1795882975434 [837ms]   attempt 2/6
+1795882975445 [848ms]   try aar/w
+1795882992572 [3ms]     inside stage1_rce from worker
+1795882992583 [14ms]    attempt 1/6
+1795882992594 [24ms]    try aar/w
+1795882992815 [246ms]   success with 4 unit tries
+1795882992829 [259ms]   inside stage1_prim
+1795882992839 [269ms]   after setting up prims
+1795882992849 [280ms]   after gc disable
+1795882992857 [290ms]   v64: fn=0x10e821b60
+1795882992869 [300ms]   v64: fn+10 ERR
+1795882992879 [310ms]   v64: fn+18 ERR
+1795882992890 [320ms]   v64: fn+20 ERR
+1795882992903 [334ms]   v64: fallback base=0x198081000 id=
+1795882992913 [343ms]   jsc_base now: 0x198081000
+1795882992922 [354ms]   ios_version: 18,6
+1795882992933 [364ms]   v71: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795882992948 [378ms]   v71: hdr sweep 8191 0x190080000
+1795882992961 [392ms]   v71: hdr sweep 16383 0x188080000
+1795882992976 [406ms]   v71: hdr sweep 24575 0x180080000
+1795882992987 [416ms]   v71: cache hdr 0x180000000 step 24607
+1795882993000 [429ms]   v71: list kind=text off=0x17d48 count=3012
+1795882993023 [453ms]   v71: img 0 /usr/lib/libobjc.A.dylib
+1795882993035 [465ms]   v71: img 1 /usr/lib/system/libsystem_trace.dylib
+1795882993046 [475ms]   v71: img 2 /usr/lib/system/libxpc.dylib
+1795882993057 [487ms]   v71: img 3 /usr/lib/system/libsystem_blocks.dylib
+1795882993067 [497ms]   v71: img 4 /usr/lib/system/libsystem_c.dylib
+1795882993080 [510ms]   v71: jsc unslid 0x198081000
+1795882993152 [582ms]   v71: slideList 0x0 align=0
+1795882993164 [593ms]   v71: list done jsc=yes pth=no
+1795882993186 [616ms]   v71: sweep magics=36
+1795882993198 [628ms]   RESOLVE FAIL pc=0x0 ios=18.6
+1795882993208 [639ms]   attempt 1 threw: Error: device unresolved
+1795882993219 [649ms]   attempt 1 failed
+1795882993230 [659ms]   attempt 2/6
+1795882993240 [671ms]   try aar/w
+1795883005407 [644ms]   jsc_base now: 0x198081000
+1795883005418 [656ms]   ios_version: 18,6
+1795883005429 [666ms]   v71: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795883005444 [681ms]   v71: hdr sweep 8191 0x190080000
+1795883005456 [694ms]   v71: hdr sweep 16383 0x188080000
+1795883005469 [707ms]   v71: hdr sweep 24575 0x180080000
+1795883005481 [717ms]   v71: cache hdr 0x180000000 step 24607
+1795883005491 [728ms]   v71: list kind=text off=0x17d48 count=3012
+1795883005501 [738ms]   v71: img 0 /usr/lib/libobjc.A.dylib
+1795883005511 [749ms]   v71: img 1 /usr/lib/system/libsystem_trace.dylib
+1795883005522 [760ms]   v71: img 2 /usr/lib/system/libxpc.dylib
+1795883005533 [770ms]   v71: img 3 /usr/lib/system/libsystem_blocks.dylib
+1795883005543 [781ms]   v71: img 4 /usr/lib/system/libsystem_c.dylib
+1795883005556 [793ms]   v71: jsc unslid 0x198081000
+1795883005621 [858ms]   v71: slideList 0x0 align=0
+1795883015092 [3ms]     inside stage1_rce from worker
+1795883015104 [15ms]    attempt 1/6
+1795883015121 [28ms]    try aar/w
+1795883015650 [561ms]   failed _make_rw ... retry
+1795883015661 [572ms]   attempt 1 failed
+1795883015671 [582ms]   attempt 2/6
+1795883015682 [592ms]   try aar/w
+1795883015768 [679ms]   success with 3 unit tries
+1795883015781 [692ms]   inside stage1_prim
+1795883015792 [703ms]   after setting up prims
+1795883015803 [714ms]   after gc disable
+1795883015815 [725ms]   v64: fn=0x10c941b60
+1795883015828 [738ms]   v64: fn+10 ERR
+1795883015839 [749ms]   v64: fn+18 ERR
+1795883015850 [761ms]   v64: fn+20 ERR
+1795883015864 [774ms]   v64: fallback base=0x198081000 id=
+1795883015875 [786ms]   jsc_base now: 0x198081000
+1795883015887 [798ms]   ios_version: 18,6
+1795883015902 [810ms]   v71: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795883015926 [837ms]   v71: hdr sweep 8191 0x190080000
+1795883015948 [860ms]   v71: hdr sweep 16383 0x188080000
+1795883015971 [883ms]   v71: hdr sweep 24575 0x180080000
+1795883015982 [893ms]   v71: cache hdr 0x180000000 step 24607
+1795883016762 [1668ms]  failed _make_rw ... retry
+1795883027948 [2ms]     inside stage1_rce from worker
+1795883027960 [14ms]    attempt 1/6
+1795883027972 [27ms]    try aar/w
+1795883028058 [113ms]   success with 3 unit tries
+1795883028072 [127ms]   inside stage1_prim
+1795883028082 [138ms]   after setting up prims
+1795883028093 [148ms]   after gc disable
+1795883028104 [159ms]   v64: fn=0x10d3c1b60
+1795883028117 [172ms]   v64: fn+10 ERR
+1795883028128 [183ms]   v64: fn+18 ERR
+1795883028139 [194ms]   v64: fn+20 ERR
+1795883028152 [208ms]   v64: fallback base=0x198081000 id=
+1795883028162 [218ms]   jsc_base now: 0x198081000
+1795883028173 [229ms]   ios_version: 18,6
+1795883028185 [240ms]   v71: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795883028210 [265ms]   v71: hdr sweep 8191 0x190080000
+1795883028235 [289ms]   v71: hdr sweep 16383 0x188080000
+1795883028260 [315ms]   v71: hdr sweep 24575 0x180080000
+1795883028270 [325ms]   v71: cache hdr 0x180000000 step 24607
+1795883028282 [337ms]   v71: list kind=text off=0x17d48 count=3012
+1795883028293 [348ms]   v71: img 0 /usr/lib/libobjc.A.dylib
+1795883028304 [359ms]   v71: img 1 /usr/lib/system/libsystem_trace.dylib
+1795883028315 [370ms]   v71: img 2 /usr/lib/system/libxpc.dylib
+1795883028326 [381ms]   v71: img 3 /usr/lib/system/libsystem_blocks.dylib
+1795883028338 [392ms]   v71: img 4 /usr/lib/system/libsystem_c.dylib
+1795883028351 [406ms]   v71: jsc unslid 0x198081000
+1795883028419 [474ms]   v71: slideList 0x0 align=0
+1795883028429 [486ms]   v71: list done jsc=yes pth=no
+1795883028449 [504ms]   v71: sweep magics=36
+1795883028463 [517ms]   RESOLVE FAIL pc=0x0 ios=18.6
+1795883028473 [528ms]   attempt 1 threw: Error: device unresolved
+1795883028486 [540ms]   attempt 1 failed
+1795883028497 [551ms]   attempt 2/6
+1795883028507 [562ms]   try aar/w
+1795883112635 [2ms]     inside stage1_rce from worker
+1795883112646 [13ms]    attempt 1/6
+1795883112657 [25ms]    try aar/w
+1795883113029 [396ms]   success with 11 unit tries
+1795883113041 [409ms]   inside stage1_prim
+1795883113053 [421ms]   after setting up prims
+1795883113064 [432ms]   after gc disable
+1795883113074 [442ms]   v64: fn=0x10d345b60
+1795883113086 [455ms]   v64: fn+10 ERR
+1795883113096 [464ms]   v64: fn+18 ERR
+1795883113107 [474ms]   v64: fn+20 ERR
+1795883113120 [487ms]   v64: fallback base=0x198081000 id=
+1795883113130 [498ms]   jsc_base now: 0x198081000
+1795883113141 [510ms]   ios_version: 18,6
+1795883113152 [520ms]   v72: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795883113171 [540ms]   v72: NAME val=0x1802b7dd4
+1795883113182 [550ms]   v72: cands=96 named=1802b7dd4
+1795883113197 [564ms]   v72: hdr sweep 8191 0x190080000
+1795883113211 [579ms]   v72: hdr sweep 16383 0x188080000
+1795883113223 [592ms]   v72: hdr sweep 24575 0x180080000
+1795883113234 [602ms]   v72: cache hdr 0x180000000 step 24607
+1795883113319 [685ms]   v72: images=3012 jscUn=198081000 pthpaths=0
+1795883113331 [699ms]   v72: slideList 0x0
+1795883113341 [709ms]   v72: named inside /usr/lib/system/libdyld.dylib base=0x1802b7000
+1795883113363 [731ms]   RESOLVE FAIL pc=0x0 ios=18.6
+1795883113374 [741ms]   attempt 1 threw: Error: device unresolved
+1795883113382 [752ms]   attempt 1 failed
+1795883113392 [760ms]   attempt 2/6
+1795883113400 [770ms]   try aar/w
+1795883113872 [1238ms]  failed _make_rw ... retry
+1795883121416 [3ms]     inside stage1_rce from worker
+1795883121427 [12ms]    attempt 1/6
+1795883121437 [23ms]    try aar/w
+1795883121837 [419ms]   success with 21 unit tries
+1795883121851 [436ms]   inside stage1_prim
+1795883121862 [447ms]   after setting up prims
+1795883121873 [458ms]   after gc disable
+1795883121884 [469ms]   v64: fn=0x10d3e1b60
+1795883121896 [483ms]   v64: fn+10 ERR
+1795883121904 [492ms]   v64: fn+18 ERR
+1795883121914 [500ms]   v64: fn+20 ERR
+1795883121929 [514ms]   v64: fallback base=0x198081000 id=
+1795883121937 [524ms]   jsc_base now: 0x198081000
+1795883121947 [533ms]   ios_version: 18,6
+1795883121959 [544ms]   v72: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795883121973 [559ms]   v72: NAME val=0x1802b7dd4
+1795883121984 [570ms]   v72: cands=96 named=1802b7dd4
+1795883121997 [583ms]   v72: hdr sweep 8191 0x190080000
+1795883122010 [596ms]   v72: hdr sweep 16383 0x188080000
+1795883122025 [610ms]   v72: hdr sweep 24575 0x180080000
+1795883122036 [621ms]   v72: cache hdr 0x180000000 step 24607
+1795883122121 [706ms]   v72: images=3012 jscUn=198081000 pthpaths=0
+1795883122133 [717ms]   v72: slideList 0x0
+1795883122144 [729ms]   v72: named inside /usr/lib/system/libdyld.dylib base=0x1802b7000
+1795883122165 [750ms]   RESOLVE FAIL pc=0x0 ios=18.6
+1795883122177 [762ms]   attempt 1 threw: Error: device unresolved
+1795883122188 [773ms]   attempt 1 failed
+1795883122197 [783ms]   attempt 2/6
+1795883122206 [793ms]   try aar/w
+1795883122681 [1267ms]  failed _make_rw ... retry
+1795883130349 [3ms]     inside stage1_rce from worker
+1795883130359 [12ms]    attempt 1/6
+1795883130370 [22ms]    try aar/w
+1795883130583 [235ms]   success with 10 unit tries
+1795883130595 [248ms]   inside stage1_prim
+1795883130606 [259ms]   after setting up prims
+1795883130617 [269ms]   after gc disable
+1795883130629 [281ms]   v64: fn=0x10d3e1b60
+1795883130641 [294ms]   v64: fn+10 ERR
+1795883130652 [304ms]   v64: fn+18 ERR
+1795883130663 [315ms]   v64: fn+20 ERR
+1795883130676 [329ms]   v64: fallback base=0x198081000 id=
+1795883130687 [339ms]   jsc_base now: 0x198081000
+1795883130698 [351ms]   ios_version: 18,6
+1795883130709 [361ms]   v72: control magic=0xfeedfacf id=/System/Library/Frameworks/JavaScriptCore.framework/JavaScriptCore
+1795883130722 [375ms]   v72: NAME val=0x1802b7dd4
+1795883130734 [386ms]   v72: cands=96 named=1802b7dd4
+1795883130747 [400ms]   v72: hdr sweep 8191 0x190080000
+1795883130761 [413ms]   v72: hdr sweep 16383 0x188080000
+1795883130773 [426ms]   v72: hdr sweep 24575 0x180080000
+1795883130782 [436ms]   v72: cache hdr 0x180000000 step 24607
+1795883130861 [513ms]   v72: images=3012 jscUn=198081000 pthpaths=0
+1795883130873 [524ms]   v72: slideList 0x0
+1795883130884 [535ms]   v72: named inside /usr/lib/system/libdyld.dylib base=0x1802b7000
+1795883130904 [556ms]   RESOLVE FAIL pc=0x0 ios=18.6
+1795883130915 [567ms]   attempt 1 threw: Error: device unresolved
+1795883130926 [577ms]   attempt 1 failed
+1795883130938 [590ms]   attempt 2/6
+1795883130949 [600ms]   try aar/w
+1795883138170 [3ms]     inside stage1_rce from worker
+1795883138181 [14ms]    attempt 1/6
+1795883138192 [25ms]    try aar/w
+1795883138746 [579ms]   failed _make_rw ... retry
+1795883138758 [590ms]   attempt 1 failed
+1795883138769 [601ms]   attempt 2/6
+1795883139311 [3ms]     inside stage1_rce from worker
+1795883139322 [14ms]    attempt 1/6
+1795883139334 [26ms]    try aar/w

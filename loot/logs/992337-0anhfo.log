@@ -1,0 +1,13 @@
+1795882993799 [1228ms]  failed _make_rw ... retry
+1795883004766 [3ms]     inside stage1_rce from worker
+1795883004777 [14ms]    attempt 1/6
+1795883004789 [25ms]    try aar/w
+1795883005303 [540ms]   success with 29 unit tries
+1795883005316 [554ms]   inside stage1_prim
+1795883005327 [564ms]   after setting up prims
+1795883005338 [575ms]   after gc disable
+1795883005349 [586ms]   v64: fn=0x10e3edb60
+1795883005361 [599ms]   v64: fn+10 ERR
+1795883005371 [609ms]   v64: fn+18 ERR
+1795883005382 [619ms]   v64: fn+20 ERR
+1795883005396 [633ms]   v64: fallback base=0x198081000 id=

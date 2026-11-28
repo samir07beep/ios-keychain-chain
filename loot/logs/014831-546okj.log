@@ -1,0 +1,15 @@
+1795883015993 [904ms]   v71: list kind=text off=0x17d48 count=3012
+1795883016003 [915ms]   v71: img 0 /usr/lib/libobjc.A.dylib
+1795883016013 [924ms]   v71: img 1 /usr/lib/system/libsystem_trace.dylib
+1795883016023 [935ms]   v71: img 2 /usr/lib/system/libxpc.dylib
+1795883016054 [965ms]   v71: img 3 /usr/lib/system/libsystem_blocks.dylib
+1795883016065 [976ms]   v71: img 4 /usr/lib/system/libsystem_c.dylib
+1795883016077 [988ms]   v71: jsc unslid 0x198081000
+1795883016145 [1055ms]  v71: slideList 0x0 align=0
+1795883016156 [1068ms]  v71: list done jsc=yes pth=no
+1795883016177 [1088ms]  v71: sweep magics=36
+1795883016195 [1103ms]  RESOLVE FAIL pc=0x0 ios=18.6
+1795883016204 [1117ms]  attempt 2 threw: Error: device unresolved
+1795883016214 [1126ms]  attempt 2 failed
+1795883016224 [1136ms]  attempt 3/6
+1795883016235 [1146ms]  try aar/w
