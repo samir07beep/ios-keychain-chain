@@ -1,0 +1,12 @@
+1795912351644 [711ms]   v78: nest cs=0x1f2c2d460 rowVt=0x1f119a630
+1795912351662 [729ms]   v78: p0=0x1f2df4a90
+1795912352088 [4ms]     inside stage1_rce from worker
+1795912352102 [20ms]    attempt 1/6
+1795912352115 [32ms]    try aar/w
+1795912359779 [3ms]     inside stage1_rce from worker
+1795912359790 [16ms]    attempt 1/6
+1795912359800 [24ms]    try aar/w
+1795912360368 [587ms]   failed _make_rw ... retry
+1795912360381 [607ms]   attempt 1 failed
+1795912360396 [620ms]   attempt 2/6
+1795912360410 [634ms]   try aar/w
