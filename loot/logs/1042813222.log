@@ -1,0 +1,11 @@
+1795891874452 [4ms]     inside stage1_rce from worker
+1795891874468 [21ms]    attempt 1/6
+1795891874482 [36ms]    try aar/w
+1795891874777 [322ms]   failed _make_rw ... retry
+1795891874791 [344ms]   attempt 1 failed
+1795891874806 [359ms]   attempt 2/6
+1795891874818 [373ms]   try aar/w
+1795891875093 [635ms]   failed _make_rw ... retry
+1795891875106 [661ms]   attempt 2 failed
+1795891875121 [674ms]   attempt 3/6
+1795891875133 [687ms]   try aar/w

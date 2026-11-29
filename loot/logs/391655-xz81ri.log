@@ -3724,3 +3724,165 @@
 1795885288764 [710ms]   v77: magicSld=0xfeedfacf
 1795885288779 [722ms]   v77: magicNom=0xf85f8028
 1795885288796 [737ms]   v77: vtSld=0x1d0533a1e
+1795885583414 [4ms]     inside stage1_rce from worker
+1795885583426 [16ms]    attempt 1/6
+1795885583437 [28ms]    try aar/w
+1795885583631 [221ms]   success with 9 unit tries
+1795885583643 [233ms]   inside stage1_prim
+1795885583653 [243ms]   after setting up prims
+1795885583664 [255ms]   after gc disable
+1795885583675 [266ms]   v64: fn=0x111921b60
+1795885583688 [278ms]   v64: fn+10 ERR
+1795885583698 [288ms]   v64: fn+18 ERR
+1795885583708 [298ms]   v64: fn+20 ERR
+1795885583737 [328ms]   v64: fallback base=0x198081000 id=
+1795885583748 [338ms]   jsc_base now: 0x198081000
+1795885583758 [349ms]   ios_version: 18,6
+1795885583774 [364ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795885583785 [374ms]   v73: named=1802b7dd4
+1795885583795 [386ms]   v76: dev=iPhone16,2_22G86 slideA=0x-2081000 align=0 magic=0xfeedfacf rows=1
+1795885583807 [396ms]   v77: vt=0x1f119a630 jsc=0x198081000 gfp=0x19902bfcc dgfp=-14c28f0 dtab=-2081000
+1795885583817 [407ms]   v77: magicSld=0xfeedfacf
+1795885583829 [419ms]   v77: magicNom=0xf85f8028
+1795885583840 [430ms]   v77: vtSld=0x1d0533a1e
+1795885583851 [440ms]   v78: cs=0x1f2c2d460
+1795885583861 [452ms]   v78: len=0
+1795885583871 [461ms]   v78: liveVt=0xx cands=0 via=none
+1795885583879 [471ms]   v76: gateA=0
+1795885583890 [480ms]   v76: iPhone16,2_22G86 detA g=0 ctx=0x1e96a7300 raw=0x1f2c2d460 tab=no ts=0 kc=1
+1795885583900 [490ms]   v76: A failed, probing slide 0 last
+1795885584221 [3ms]     inside stage1_rce from worker
+1795885584235 [14ms]    attempt 1/6
+1795885584246 [28ms]    try aar/w
+1795885584369 [149ms]   success with 4 unit tries
+1795885584383 [163ms]   inside stage1_prim
+1795885584394 [176ms]   after setting up prims
+1795885584405 [187ms]   after gc disable
+1795885584420 [198ms]   v64: fn=0x1108e1b60
+1795885584437 [216ms]   v64: fn+10 ERR
+1795885584450 [231ms]   v64: fn+18 ERR
+1795885584461 [243ms]   v64: fn+20 ERR
+1795885584474 [257ms]   v64: fallback base=0x198081000 id=
+1795885584486 [267ms]   jsc_base now: 0x198081000
+1795885584497 [279ms]   ios_version: 18,6
+1795885584510 [292ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795885584521 [303ms]   v73: named=1802b7dd4
+1795885584532 [314ms]   v76: dev=iPhone16,2_22G86 slideA=0x-2081000 align=0 magic=0xfeedfacf rows=1
+1795885584543 [325ms]   v77: vt=0x1f119a630 jsc=0x198081000 gfp=0x19902bfcc dgfp=-14c28f0 dtab=-2081000
+1795885584554 [337ms]   v77: magicSld=0xfeedfacf
+1795885584565 [347ms]   v77: magicNom=0xf85f8028
+1795885584578 [357ms]   v77: vtSld=0x1d0533a1e
+1795885584590 [371ms]   v78: cs=0x1f2c2d460
+1795885584601 [383ms]   v78: len=0
+1795885584611 [394ms]   v78: liveVt=0xx cands=0 via=none
+1795885584623 [404ms]   v76: gateA=0
+1795885584633 [415ms]   v76: iPhone16,2_22G86 detA g=0 ctx=0x1e96a7300 raw=0x1f2c2d460 tab=no ts=0 kc=1
+1795885584643 [425ms]   v76: A failed, probing slide 0 last
+1795885645181 [2ms]     inside stage1_rce from worker
+1795885645192 [12ms]    attempt 1/6
+1795885645203 [23ms]    try aar/w
+1795885645412 [233ms]   success with 8 unit tries
+1795885645424 [246ms]   inside stage1_prim
+1795885645434 [256ms]   after setting up prims
+1795885645444 [266ms]   after gc disable
+1795885645455 [276ms]   v64: fn=0x10d921b60
+1795885645467 [289ms]   v64: fn+10 ERR
+1795885645478 [299ms]   v64: fn+18 ERR
+1795885645489 [310ms]   v64: fn+20 ERR
+1795885645502 [324ms]   v64: fallback base=0x198081000 id=
+1795885645512 [334ms]   jsc_base now: 0x198081000
+1795885645522 [344ms]   ios_version: 18,6
+1795885645534 [356ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795885645545 [366ms]   v73: named=1802b7dd4
+1795885645556 [377ms]   v76: dev=iPhone16,2_22G86 slideA=0x-2081000 align=0 magic=0xfeedfacf rows=1
+1795885645567 [388ms]   v77: vt=0x1f119a630 jsc=0x198081000 gfp=0x19902bfcc dgfp=-14c28f0 dtab=-2081000
+1795885645577 [399ms]   v77: magicSld=0xfeedfacf
+1795885645588 [409ms]   v77: magicNom=0xf85f8028
+1795885645598 [420ms]   v77: vtSld=0x1d0533a1e
+1795885645608 [430ms]   v78: cs=0x1f2c2d460
+1795885645618 [440ms]   v78: len=0
+1795885645628 [450ms]   v78: liveVt=0xx cands=0 via=none
+1795885645638 [460ms]   v76: gateA=0
+1795885645646 [470ms]   v76: iPhone16,2_22G86 detA g=0 ctx=0x1e96a7300 raw=0x1f2c2d460 tab=no ts=0 kc=1
+1795885645657 [479ms]   v76: A failed, probing slide 0 last
+1795885645964 [4ms]     inside stage1_rce from worker
+1795885645975 [16ms]    attempt 1/6
+1795885645987 [28ms]    try aar/w
+1795885646243 [282ms]   success with 5 unit tries
+1795885646257 [297ms]   inside stage1_prim
+1795885646269 [309ms]   after setting up prims
+1795885646282 [321ms]   after gc disable
+1795885646294 [334ms]   v64: fn=0x1103a1b60
+1795885646312 [350ms]   v64: fn+10 ERR
+1795885646325 [364ms]   v64: fn+18 ERR
+1795885646337 [377ms]   v64: fn+20 ERR
+1795885646353 [393ms]   v64: fallback base=0x198081000 id=
+1795885646365 [405ms]   jsc_base now: 0x198081000
+1795885646376 [417ms]   ios_version: 18,6
+1795885646390 [430ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795885646402 [442ms]   v73: named=1802b7dd4
+1795885646413 [454ms]   v76: dev=iPhone16,2_22G86 slideA=0x-2081000 align=0 magic=0xfeedfacf rows=1
+1795885646425 [465ms]   v77: vt=0x1f119a630 jsc=0x198081000 gfp=0x19902bfcc dgfp=-14c28f0 dtab=-2081000
+1795885646437 [477ms]   v77: magicSld=0xfeedfacf
+1795885646448 [489ms]   v77: magicNom=0xf85f8028
+1795885646459 [500ms]   v77: vtSld=0x1d0533a1e
+1795885646472 [511ms]   v78: cs=0x1f2c2d460
+1795885646483 [524ms]   v78: len=0
+1795885646494 [535ms]   v78: liveVt=0xx cands=0 via=none
+1795885646505 [546ms]   v76: gateA=0
+1795885646516 [557ms]   v76: iPhone16,2_22G86 detA g=0 ctx=0x1e96a7300 raw=0x1f2c2d460 tab=no ts=0 kc=1
+1795885646527 [568ms]   v76: A failed, probing slide 0 last
+1795885656996 [3ms]     inside stage1_rce from worker
+1795885657010 [15ms]    attempt 1/6
+1795885657021 [28ms]    try aar/w
+1795885657202 [209ms]   success with 7 unit tries
+1795885657214 [222ms]   inside stage1_prim
+1795885657225 [232ms]   after setting up prims
+1795885657238 [243ms]   after gc disable
+1795885657249 [256ms]   v64: fn=0x10e981b60
+1795885657261 [269ms]   v64: fn+10 ERR
+1795885657272 [279ms]   v64: fn+18 ERR
+1795885657285 [289ms]   v64: fn+20 ERR
+1795885657299 [306ms]   v64: fallback base=0x198081000 id=
+1795885657311 [317ms]   jsc_base now: 0x198081000
+1795885657322 [329ms]   ios_version: 18,6
+1795885657334 [342ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795885657348 [354ms]   v73: named=1802b7dd4
+1795885657360 [366ms]   v76: dev=iPhone16,2_22G86 slideA=0x-2081000 align=0 magic=0xfeedfacf rows=1
+1795885657370 [377ms]   v77: vt=0x1f119a630 jsc=0x198081000 gfp=0x19902bfcc dgfp=-14c28f0 dtab=-2081000
+1795885657380 [388ms]   v77: magicSld=0xfeedfacf
+1795885657391 [398ms]   v77: magicNom=0xf85f8028
+1795885657403 [409ms]   v77: vtSld=0x1d0533a1e
+1795885657413 [420ms]   v78: cs=0x1f2c2d460
+1795885657424 [431ms]   v78: len=0
+1795885657436 [442ms]   v78: liveVt=0xx cands=0 via=none
+1795885657445 [453ms]   v76: gateA=0
+1795885657456 [463ms]   v76: iPhone16,2_22G86 detA g=0 ctx=0x1e96a7300 raw=0x1f2c2d460 tab=no ts=0 kc=1
+1795885657466 [474ms]   v76: A failed, probing slide 0 last
+1795885657783 [3ms]     inside stage1_rce from worker
+1795885657796 [17ms]    attempt 1/6
+1795885657810 [30ms]    try aar/w
+1795885657983 [204ms]   success with 7 unit tries
+1795885657995 [219ms]   inside stage1_prim
+1795885658006 [229ms]   after setting up prims
+1795885658017 [240ms]   after gc disable
+1795885658028 [251ms]   v64: fn=0x111921b60
+1795885658041 [264ms]   v64: fn+10 ERR
+1795885658053 [274ms]   v64: fn+18 ERR
+1795885658064 [286ms]   v64: fn+20 ERR
+1795885658078 [301ms]   v64: fallback base=0x198081000 id=
+1795885658089 [311ms]   jsc_base now: 0x198081000
+1795885658100 [323ms]   ios_version: 18,6
+1795885658113 [336ms]   v73: NAME val=0x1802b7dd4 insn=0xaa0003e1
+1795885658125 [346ms]   v73: named=1802b7dd4
+1795885658137 [358ms]   v76: dev=iPhone16,2_22G86 slideA=0x-2081000 align=0 magic=0xfeedfacf rows=1
+1795885658150 [371ms]   v77: vt=0x1f119a630 jsc=0x198081000 gfp=0x19902bfcc dgfp=-14c28f0 dtab=-2081000
+1795885658159 [384ms]   v77: magicSld=0xfeedfacf
+1795885658170 [392ms]   v77: magicNom=0xf85f8028
+1795885658182 [403ms]   v77: vtSld=0x1d0533a1e
+1795885658193 [416ms]   v78: cs=0x1f2c2d460
+1795885658205 [426ms]   v78: len=0
+1795885658215 [438ms]   v78: liveVt=0xx cands=0 via=none
+1795885658226 [449ms]   v76: gateA=0
+1795885658237 [460ms]   v76: iPhone16,2_22G86 detA g=0 ctx=0x1e96a7300 raw=0x1f2c2d460 tab=no ts=0 kc=1
+1795885658248 [471ms]   v76: A failed, probing slide 0 last

@@ -3,8 +3,8 @@
   "wvafwk": {
    "id": "wvafwk",
    "first": 1795878707042,
-   "cmds": 17,
-   "last": 1795885287884,
+   "cmds": 21,
+   "last": 1795895668843,
    "ip": "::ffff:127.0.0.1",
    "sid": "ffff127001",
    "info": {
@@ -16,15 +16,145 @@
     "w": 430,
     "h": 932,
     "dpr": 3,
-    "url": "http://76.65.109.232:8080/?dm=iPhone16%2C2&reset=1&t=1795831252597&force=1",
+    "url": "http://70.30.160.12:8080/?dm=iPhone16,2&reset=1",
     "coi": false,
     "sab": false,
-    "wname": "{\"ds_run\":\"287705\",\"ds_live\":\"1\"}",
-    "t": 1795885287715
+    "wname": "{\"ds_run\":\"410370\",\"ds_live\":\"1\"}",
+    "t": 1795895668652
+   },
+   "stageIdx": -1,
+   "stage": null,
+   "verdict": "new"
+  },
+  "hno5rw": {
+   "id": "hno5rw",
+   "first": 1795891499932,
+   "cmds": 0,
+   "last": 1795891499932,
+   "ip": "::ffff:127.0.0.1",
+   "sid": "ffff127001",
+   "info": {
+    "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "platform": "Win32",
+    "lang": "en",
+    "model": "unknown",
+    "ios": "",
+    "w": 1536,
+    "h": 864,
+    "dpr": 1,
+    "url": "http://127.0.0.1:8080/",
+    "coi": true,
+    "sab": true,
+    "wname": "{\"ds_run\":\"499885\",\"ds_live\":\"1\"}",
+    "t": 1795891499925
+   },
+   "stageIdx": -1,
+   "stage": null,
+   "verdict": "new"
+  },
+  "t7dc3r": {
+   "id": "t7dc3r",
+   "first": 1795891861082,
+   "cmds": 9,
+   "last": 1795911679906,
+   "ip": "::ffff:127.0.0.1",
+   "sid": "ffff127001",
+   "info": {
+    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+    "platform": "iPhone",
+    "lang": "en-CA",
+    "model": "iPhone",
+    "ios": "18.6",
+    "w": 414,
+    "h": 896,
+    "dpr": 3,
+    "url": "http://76.65.109.232:8080/?dm=iPhone16,2&reset=1&t=1795831252597",
+    "coi": false,
+    "sab": false,
+    "wname": "{\"ds_run\":\"679656\",\"ds_live\":\"1\"}",
+    "t": 1795911679662
    },
    "stageIdx": -1,
    "stage": null,
    "verdict": "live"
+  },
+  "by0bia": {
+   "id": "by0bia",
+   "first": 1795891868147,
+   "cmds": 0,
+   "last": 1795893290037,
+   "ip": "::ffff:127.0.0.1",
+   "sid": "ffff127001",
+   "info": {
+    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.1 Mobile/15E148 Safari/604.1",
+    "platform": "iPhone",
+    "lang": "en-CA",
+    "model": "iPhone",
+    "ios": "18.7",
+    "w": 414,
+    "h": 896,
+    "dpr": 3,
+    "url": "http://70.30.160.12:8080/?dm=iPhone16,2&reset=1",
+    "coi": false,
+    "sab": false,
+    "wname": "{\"ds_run\":\"075630\",\"ds_live\":\"1\"}",
+    "t": 1795893288556
+   },
+   "stageIdx": -1,
+   "stage": null,
+   "verdict": "new"
+  },
+  "1cmna58": {
+   "id": "1cmna58",
+   "first": 1795892016538,
+   "cmds": 0,
+   "last": 1795892016538,
+   "ip": "::ffff:127.0.0.1",
+   "sid": "ffff127001",
+   "info": {
+    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.2 Mobile/23G90 Safari/604.1",
+    "platform": "iPhone",
+    "lang": "en-CA",
+    "model": "iPhone",
+    "ios": "18.7",
+    "w": 440,
+    "h": 956,
+    "dpr": 3,
+    "url": "http://70.30.160.12:8080/?dm=iPhone16,2&reset=1",
+    "coi": false,
+    "sab": false,
+    "wname": "{\"ds_run\":\"015228\",\"ds_live\":\"1\"}",
+    "t": 1795892015240
+   },
+   "stageIdx": -1,
+   "stage": null,
+   "verdict": "new"
+  },
+  "9ar3tx": {
+   "id": "9ar3tx",
+   "first": 1795892089068,
+   "cmds": 0,
+   "last": 1795892239195,
+   "ip": "::ffff:127.0.0.1",
+   "sid": "ffff127001",
+   "info": {
+    "ua": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1",
+    "platform": "iPhone",
+    "lang": "en-CA",
+    "model": "iPhone",
+    "ios": "18.6",
+    "w": 440,
+    "h": 956,
+    "dpr": 3,
+    "url": "http://70.30.160.12:8080/?dm=iPhone17,2&reset=1",
+    "coi": false,
+    "sab": false,
+    "wname": "{\"ds_run\":\"217717\",\"ds_live\":\"1\"}",
+    "t": 1795892237734
+   },
+   "stageIdx": -1,
+   "stage": null,
+   "verdict": "new"
   }
  },
  "cmds": [
@@ -189,6 +319,131 @@
    "ts": 1795883757067,
    "sent": 1795883909836,
    "done": 1795883909873
+  },
+  {
+   "id": 13,
+   "dev": "wvafwk",
+   "kind": "persist",
+   "arg": "",
+   "status": "done",
+   "ts": 1795885613879,
+   "sent": 1795885644951,
+   "done": 1795885644972
+  },
+  {
+   "id": 14,
+   "dev": "wvafwk",
+   "kind": "dumpkeychain",
+   "arg": "",
+   "status": "done",
+   "ts": 1795885616561,
+   "sent": 1795885644951,
+   "done": 1795885644975
+  },
+  {
+   "id": 15,
+   "dev": "wvafwk",
+   "kind": "discover",
+   "arg": "",
+   "status": "done",
+   "ts": 1795885625804,
+   "sent": 1795885644951,
+   "done": 1795885644976
+  },
+  {
+   "id": 16,
+   "dev": "wvafwk",
+   "kind": "clear",
+   "arg": "",
+   "status": "done",
+   "ts": 1795885627288,
+   "sent": 1795885644951,
+   "done": 1795885644974
+  },
+  {
+   "id": 21,
+   "dev": "t7dc3r",
+   "kind": "dumpkeychain",
+   "arg": "",
+   "status": "sent",
+   "ts": 1795892179775,
+   "sent": 1795892216775
+  },
+  {
+   "id": 22,
+   "dev": "t7dc3r",
+   "kind": "dumpkeychain",
+   "arg": "",
+   "status": "sent",
+   "ts": 1795892191435,
+   "sent": 1795892216775
+  },
+  {
+   "id": 23,
+   "dev": "t7dc3r",
+   "kind": "status",
+   "arg": "",
+   "status": "done",
+   "ts": 1795892192042,
+   "sent": 1795892216775,
+   "done": 1795892216832
+  },
+  {
+   "id": 24,
+   "dev": "t7dc3r",
+   "kind": "discover",
+   "arg": "",
+   "status": "done",
+   "ts": 1795892192415,
+   "sent": 1795892216775,
+   "done": 1795892216858
+  },
+  {
+   "id": 25,
+   "dev": "t7dc3r",
+   "kind": "rerun",
+   "arg": "",
+   "status": "done",
+   "ts": 1795892193171,
+   "sent": 1795892216775,
+   "done": 1795892216873
+  },
+  {
+   "id": 26,
+   "dev": "t7dc3r",
+   "kind": "rerun",
+   "arg": "",
+   "status": "done",
+   "ts": 1795892193774,
+   "sent": 1795892216775,
+   "done": 1795892216889
+  },
+  {
+   "id": 27,
+   "dev": "t7dc3r",
+   "kind": "rerun",
+   "arg": "",
+   "status": "sent",
+   "ts": 1795892193919,
+   "sent": 1795892216775
+  },
+  {
+   "id": 28,
+   "dev": "t7dc3r",
+   "kind": "rerun",
+   "arg": "",
+   "status": "sent",
+   "ts": 1795892194073,
+   "sent": 1795892216775
+  },
+  {
+   "id": 29,
+   "dev": "t7dc3r",
+   "kind": "rerun",
+   "arg": "",
+   "status": "sent",
+   "ts": 1795892194226,
+   "sent": 1795892216775
   }
  ],
  "results": [
@@ -310,6 +565,62 @@
    "cmd": 9,
    "out": "relaunching http://76.65.109.232:8080/?dm=iPhone16%2C2&reset=1&t=1795831252597&force=1",
    "ts": 1795883909873
+  },
+  {
+   "id": 17,
+   "dev": "wvafwk",
+   "cmd": 13,
+   "out": "window.name armed: ds_persist=1;{\"ds_run\":\"644777\",\"ds_live\":\"1\"}",
+   "ts": 1795885644972
+  },
+  {
+   "id": 18,
+   "dev": "wvafwk",
+   "cmd": 16,
+   "out": "window.name cleared",
+   "ts": 1795885644974
+  },
+  {
+   "id": 19,
+   "dev": "wvafwk",
+   "cmd": 14,
+   "out": "no handler; tried dumpKeychain, keychain, collectKeychain, dump_keychain, kc, dumpKeychainItems",
+   "ts": 1795885644975
+  },
+  {
+   "id": 20,
+   "dev": "wvafwk",
+   "cmd": 15,
+   "out": "coi=false sab=undefined\nonkeydown\nonkeypress\nonkeyup\n__dsBeacon",
+   "ts": 1795885644976
+  },
+  {
+   "id": 30,
+   "dev": "t7dc3r",
+   "cmd": 23,
+   "out": "{\"coi\":false,\"sab\":\"undefined\",\"wname\":\"{\\\"ds_run\\\":\\\"852525\\\",\\\"ds_live\\\":\\\"1\\\"}\",\"url\":\"http://70.30.160.12:8080/?dm=iPhone16,2&reset=1\",\"workers\":0,\"hidden\":true,\"rce\":\"undefined\",\"prims\":\"undefined\"}",
+   "ts": 1795892216832
+  },
+  {
+   "id": 31,
+   "dev": "t7dc3r",
+   "cmd": 24,
+   "out": "coi=false sab=undefined\nonkeydown\nonkeypress\nonkeyup\n__dsBeacon",
+   "ts": 1795892216858
+  },
+  {
+   "id": 32,
+   "dev": "t7dc3r",
+   "cmd": 25,
+   "out": "relaunching http://70.30.160.12:8080/?dm=iPhone16%2C2&reset=1&force=1",
+   "ts": 1795892216873
+  },
+  {
+   "id": 33,
+   "dev": "t7dc3r",
+   "cmd": 26,
+   "out": "relaunching http://70.30.160.12:8080/?dm=iPhone16%2C2&reset=1&force=1",
+   "ts": 1795892216889
   }
  ]
 }

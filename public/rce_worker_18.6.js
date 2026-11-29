@@ -9485,10 +9485,10 @@ let _namedCand = null;
           try { print('v77: magicSld=0x' + _r32(jsc_base).toString(16)); } catch (e) { print('v77: magicSld ERR'); }
           try { print('v77: magicNom=0x' + _r32(offsets.jsc_base).toString(16)); } catch (e) { print('v77: magicNom ERR'); }
           try { print('v77: vtSld=0x' + _bare(read64(offsets.WebCore__DedicatedWorkerGlobalScope_vtable + _slideA)).toString(16)); } catch (e) { print('v77: vtSld ERR'); }
-          /* v78: nominal vtable read dropped (0x1f1... is outside the live mapping and faults) */
-          /* v78: the row's vtable VA belongs to another build - take the live vtable off the map entry */
+          /* v78c: locate the worker ScriptExecutionContext by structure around the map symbol */
           const _v78Key = 'WebCore__DedicatedWorkerGlobalScope_vtable';
           const _v78Row = offsets[_v78Key];
+          const _v78Sym = offsets.WebCore__ZZN7WebCoreL29allScriptExecutionContextsMapEvE8contexts + _slideA;
           const _v78Code = (q) => q !== null && q >= _CACHE_LO && q < _CACHE_HI && (q & 3n) === 0n;
           const _v78Heap = (q) => q !== null && q >= 0x100000000n && q < 0x10000000000n && (q & 7n) === 0n;
           const _v78Rd = (a) => { try { return _bare(read64(a)); } catch (e) { return null; } };
@@ -9497,23 +9497,23 @@ let _namedCand = null;
             return true;
           };
           let _v78Vt = null, _v78Ctx = null, _v78How = '', _v78Best = -1n, _v78N = 0;
-          const _v78Cs = _v78Rd(offsets.WebCore__ZZN7WebCoreL29allScriptExecutionContextsMapEvE8contexts + _slideA);
-          print('v78: cs=0x' + (_v78Cs === null ? 'x' : _v78Cs.toString(16)));
-          if (_v78Heap(_v78Cs)) {
-            const _v78Ln = _r32(_v78Cs - 4n);
-            print('v78: len=' + _v78Ln);
-            const _v78Max = (_v78Ln > 0 && _v78Ln <= 64) ? _v78Ln : 64;
-            for (let i = 0; i < _v78Max; i++) {
-              const e = _v78Rd(_v78Cs + 0x30n * BigInt(i) + 0x20n);
-              if (!_v78Heap(e)) continue;
-              const v = _v78Rd(e);
-              if (!_v78Code(v)) continue;
-              _v78N++;
-              const id = _v78Rd(e + 0x138n);
-              const ok = _v78Shape(v) && _v78Heap(_v78Rd(e + 0x150n)) && _v78Heap(_v78Rd(e + 0x160n)) && id !== null && id < 0x100000000n;
-              print('v78: e' + i + ' 0x' + e.toString(16) + ' v=0x' + v.toString(16) + ' id=0x' + (id === null ? 'x' : id.toString(16)) + (ok ? ' OK' : ''));
-              if (!ok) continue;
-              if (id > _v78Best) { _v78Best = id; _v78Vt = v; _v78Ctx = e; _v78How = 'ctx' + i; }
+          print('v78: sym=0x' + _v78Sym.toString(16) + ' rowVt=0x' + _v78Row.toString(16));
+          for (let a = _v78Sym - 0x400n; a <= _v78Sym + 0x800n; a += 8n) {
+            const e = _v78Rd(a);
+            if (!_v78Heap(e)) continue;
+            const v = _v78Rd(e);
+            if (!_v78Code(v)) continue;
+            _v78N++;
+            const id = _v78Rd(e + 0x138n);
+            const ok = _v78Shape(v) && _v78Heap(_v78Rd(e + 0x150n)) && _v78Heap(_v78Rd(e + 0x160n)) && id !== null && id < 0x100000000n;
+            print('v78: hit ' + (a - _v78Sym).toString(16) + ' 0x' + e.toString(16) + ' v=0x' + v.toString(16) + ' id=0x' + (id === null ? 'x' : id.toString(16)) + (ok ? ' OK' : ''));
+            if (!ok) continue;
+            if (id > _v78Best) { _v78Best = id; _v78Vt = v; _v78Ctx = e; _v78How = 'sym' + (a - _v78Sym).toString(16); }
+          }
+          if (_v78N === 0) {
+            for (let a = _v78Sym - 0x80n; a <= _v78Sym + 0x180n; a += 8n) {
+              const w = _v78Rd(a);
+              print('v78: d' + (a - _v78Sym).toString(16) + '=0x' + (w === null ? 'x' : w.toString(16)));
             }
           }
           print('v78: liveVt=0x' + (_v78Vt === null ? 'x' : _v78Vt.toString(16)) + ' cands=' + _v78N + ' via=' + (_v78How || 'none'));
