@@ -44,3 +44,10 @@
 1795911680547 [494ms]   v77: vtSld=0x1d0533a1e
 1795911680556 [504ms]   v78: sym=0x1e96a7300 rowVt=0x1f119a630
 1795911680563 [512ms]   v78: hit -2f0 0x1f2c2d460 v=0x1f2df4a90 id=0x1a08fb268
+1795912116915 [3ms]     inside stage1_rce from worker
+1795912116926 [17ms]    attempt 1/6
+1795912116940 [30ms]    try aar/w
+1795912117466 [558ms]   failed _make_rw ... retry
+1795912117478 [569ms]   attempt 1 failed
+1795912117494 [584ms]   attempt 2/6
+1795912117506 [597ms]   try aar/w
